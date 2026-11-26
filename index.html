@@ -3,177 +3,380 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f0a1a" />
+    <meta name="theme-color" content="#0a1214" />
+    <meta
+      name="description"
+      content="Card Vault para Android — Organize seu acervo de cartas colecionáveis offline-first, anexe fotos frente e verso, consulte cotações e simule negociações com desconto flexível."
+    />
+    <meta property="og:title" content="Card Vault — Acervo &amp; Negociação de Cartas TCG" />
+    <meta
+      property="og:description"
+      content="Aplicativo Android 100% offline-first e gratuito para catalogação, fotos frente/verso e carrinho de negociação com desconto flexível."
+    />
+    <meta property="og:image" content="https://dasilvarick.github.io/card-vault/banner.png" />
+    <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <title>Card Vault — Acervo &amp; Negociação de Cartas TCG</title>
-    <style>
-      :root {
-        --bg: #0f0a1a;
-        --surface: #1b1230;
-        --border: #2e214d;
-        --text: #f3effb;
-        --muted: #b3a7cf;
-        --accent: #10b981;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        background: radial-gradient(circle at top, #1f1438 0%, var(--bg) 55%);
-        color: var(--text);
-        min-height: 100vh;
-        line-height: 1.6;
-      }
-      .wrap {
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 40px 20px 64px;
-      }
-      .hero {
-        background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(124, 58, 237, 0.14));
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        padding: 28px;
-        margin-bottom: 24px;
-      }
-      .brand-row {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        margin-bottom: 14px;
-      }
-      .brand-icon {
-        width: 56px;
-        height: 56px;
-        border-radius: 14px;
-        border: 1px solid rgba(16, 185, 129, 0.45);
-        flex-shrink: 0;
-      }
-      .badge {
-        display: inline-block;
-        font-size: 11px;
-        font-weight: 700;
-        color: #6ee7b7;
-        background: rgba(16, 185, 129, 0.15);
-        border: 1px solid rgba(16, 185, 129, 0.35);
-        border-radius: 999px;
-        padding: 3px 10px;
-        margin-bottom: 4px;
-      }
-      h1 {
-        margin: 0;
-        font-size: 28px;
-        letter-spacing: -0.02em;
-      }
-      p {
-        color: var(--muted);
-        margin: 0 0 16px;
-      }
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-        gap: 14px;
-        margin-bottom: 24px;
-      }
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        padding: 18px;
-      }
-      .card h2 {
-        margin: 0 0 6px;
-        font-size: 16px;
-        color: var(--text);
-      }
-      .card p {
-        font-size: 13px;
-        margin: 0;
-      }
-      .links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-      }
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 12px 18px;
-        border-radius: 14px;
-        text-decoration: none;
-        font-weight: 700;
-        font-size: 14px;
-      }
-      .btn-primary {
-        background: linear-gradient(135deg, #10b981, #059669);
-        color: #06191e;
-      }
-      .btn-secondary {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        color: var(--text);
-      }
-      footer {
-        margin-top: 32px;
-        font-size: 12px;
-        color: var(--muted);
-        border-top: 1px solid var(--border);
-        padding-top: 16px;
-      }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Card Vault — Acervo &amp; Negociação de Cartas TCG (Android)</title>
   </head>
   <body>
-    <main class="wrap">
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand-link" id="nav-brand">
+          <img src="./icon.svg" alt="Ícone do Card Vault" class="brand-mark" />
+          <span>Card Vault</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="#recursos" class="nav-link hide-xs" id="nav-features">Recursos</a>
+          <a href="#como-funciona" class="nav-link hide-xs" id="nav-workflow">Como funciona</a>
+          <a href="./privacy.html" class="nav-link" id="nav-privacy">Privacidade</a>
+          <a href="./terms.html" class="nav-link" id="nav-terms">Termos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
       <section class="hero">
-        <div class="brand-row">
-          <img src="./icon.svg" alt="Card Vault" class="brand-icon" />
+        <div class="container hero-grid">
           <div>
-            <span class="badge">Android • 100% Offline-First • Gratuito</span>
-            <h1>Card Vault</h1>
+            <span class="eyebrow">ANDROID • OFFLINE-FIRST • GRATUITO</span>
+            <h1>Organize, avalie e negocie seu acervo de cartas.</h1>
+            <p class="hero-lead">
+              O Card Vault coloca sua coleção inteira no bolso sem exigir cadastro ou servidores
+              externos. Catalogação rápida por câmera, fotos frente e verso, acompanhamento de
+              patrimônio e carrinho de negociação com desconto flexível.
+            </p>
+
+            <div class="cta-row">
+              <a href="#recursos" class="btn btn-primary" id="hero-explore-btn">
+                Conhecer recursos
+              </a>
+              <a href="./privacy.html" class="btn btn-secondary" id="hero-privacy-btn">
+                Política de Privacidade
+              </a>
+            </div>
+
+            <div class="trust-strip" aria-label="Destaques do aplicativo">
+              <div class="trust-stat">
+                <strong>100% Local</strong>
+                <span>Banco IndexedDB no aparelho</span>
+              </div>
+              <div class="trust-stat">
+                <strong>Sem Login</strong>
+                <span>Zero servidores ou rastreio</span>
+              </div>
+              <div class="trust-stat">
+                <strong>Ilimitado</strong>
+                <span>Cartas, perfis e backups</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone-stage" aria-label="Demonstração interativa do Card Vault">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <div class="phone-topbar">
+                  <div class="phone-app-title">
+                    <img src="./icon.svg" alt="" />
+                    <span>Card Vault</span>
+                  </div>
+                  <span class="phone-version">v1.4.0</span>
+                </div>
+
+                <div class="demo-tabs" role="tablist" aria-label="Modo de visualização">
+                  <button
+                    type="button"
+                    class="demo-tab"
+                    id="tab-negotiation"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="panel-negotiation"
+                  >
+                    Negociação
+                  </button>
+                  <button
+                    type="button"
+                    class="demo-tab"
+                    id="tab-vault"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="panel-vault"
+                  >
+                    Meu Acervo
+                  </button>
+                </div>
+
+                <div id="panel-negotiation" class="demo-panel active" role="tabpanel">
+                  <div class="demo-metric">
+                    <div class="demo-metric-label" id="demo-neg-label">
+                      Total negociado (−30% da ref.)
+                    </div>
+                    <div class="demo-metric-value" id="demo-neg-total">R$ 539,00</div>
+                    <div class="demo-metric-sub" id="demo-neg-base">
+                      Base ref.: R$ 770,00 • Desconto: −R$ 231,00
+                    </div>
+                  </div>
+
+                  <div class="demo-slider-box">
+                    <div class="demo-slider-head">
+                      <span>Desconto flexível</span>
+                      <strong id="demo-discount-readout">−30%</strong>
+                    </div>
+                    <input
+                      type="range"
+                      id="demo-discount-slider"
+                      class="demo-slider"
+                      min="0"
+                      max="50"
+                      step="5"
+                      value="30"
+                      aria-label="Porcentagem de desconto na simulação"
+                    />
+                    <div class="demo-presets">
+                      <button type="button" class="demo-preset" data-pct="0">0%</button>
+                      <button type="button" class="demo-preset" data-pct="15">−15%</button>
+                      <button type="button" class="demo-preset" data-pct="25">−25%</button>
+                      <button type="button" class="demo-preset active" data-pct="30">−30%</button>
+                    </div>
+                  </div>
+
+                  <div class="demo-list">
+                    <div class="demo-row">
+                      <div>
+                        <div class="demo-row-name">Dark Gengar #6/105</div>
+                        <div class="demo-row-meta">Neo Destiny • EN • SP</div>
+                      </div>
+                      <div class="demo-row-price" data-base="490">R$ 343,00</div>
+                    </div>
+                    <div class="demo-row">
+                      <div>
+                        <div class="demo-row-name">Espeon Holo #1/75</div>
+                        <div class="demo-row-meta">Neo Discovery • EN • NM</div>
+                      </div>
+                      <div class="demo-row-price" data-base="280">R$ 196,00</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="panel-vault" class="demo-panel" role="tabpanel">
+                  <div class="demo-metric">
+                    <div class="demo-metric-label">Patrimônio • Coleção Principal</div>
+                    <div class="demo-metric-value">R$ 4.820,00</div>
+                    <div class="demo-metric-sub">128 cartas • 14 disponíveis p/ venda</div>
+                  </div>
+
+                  <div class="demo-list">
+                    <div class="demo-row">
+                      <div>
+                        <div class="demo-row-name">Dark Gengar</div>
+                        <div class="demo-row-meta">Fotos frente/verso • Vintage</div>
+                      </div>
+                      <div class="demo-row-price">R$ 490,00</div>
+                    </div>
+                    <div class="demo-row">
+                      <div>
+                        <div class="demo-row-name">Umbreon VMAX</div>
+                        <div class="demo-row-meta">NM • 1x • Pasta Principal</div>
+                      </div>
+                      <div class="demo-row-price">R$ 310,00</div>
+                    </div>
+                    <div class="demo-row">
+                      <div>
+                        <div class="demo-row-name">Lt. Surge's Fearow</div>
+                        <div class="demo-row-meta">1st Ed. • Fotos reais</div>
+                      </div>
+                      <div class="demo-row-price">R$ 245,00</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <p>
-          Organize sua coleção de cartas colecionáveis (TCG), anexe fotos frente e verso, consulte
-          referências de mercado e simule negociações com carrinho e desconto flexível.
-        </p>
-        <div class="links">
-          <a class="btn btn-primary" href="./privacy.html">Política de Privacidade</a>
-          <a class="btn btn-secondary" href="./terms.html">Termos de Uso</a>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">RECURSOS PRINCIPAIS</span>
+            <h2>Construído para quem coleciona e negocia de verdade.</h2>
+            <p>
+              Cada tela foi desenhada para uso rápido no celular — em casa organizando fichários ou
+              na mesa fechando uma troca presencial.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-num">01</span>
+              <h3>Acervo Offline &amp; Fotos Frente e Verso</h3>
+              <p>
+                Organize cartas em múltiplos perfis e pastas, registre estado de conservação (M a
+                D), acabamento, graduação e anexe fotos reais de frente e verso visíveis em 1 toque
+                ao expandir a carta.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-num">02</span>
+              <h3>Scanner Câmera IA &amp; Catálogo Gratuito</h3>
+              <p>
+                Aponte a câmera com detecção inteligente de moldura usando sua própria chave Gemini
+                (BYOK) ou pesquise diretamente no catálogo público da TCGdex sem precisar de chave
+                de IA.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-num">03</span>
+              <h3>Carrinho de Negociação &amp; Lista de Vendas</h3>
+              <p>
+                Monte carrinhos para comprar cartas novas ou vender itens do seu acervo, aplique
+                qualquer porcentagem de desconto sobre a referência de mercado e compartilhe o
+                resumo formatado no WhatsApp ou CSV.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-num">04</span>
+              <h3>Privacidade Real &amp; Backup Portátil</h3>
+              <p>
+                Seus dados nunca saem do aparelho sem sua ação. Exporte e restaure backups completos
+                em JSON ou planilhas CSV a qualquer momento — sua chave API pessoal nunca é incluída
+                nos arquivos exportados.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="grid">
-        <div class="card">
-          <h2>Acervo Local Seguro</h2>
-          <p>
-            Seus dados ficam salvos exclusivamente no seu celular (IndexedDB), com múltiplos perfis
-            e backup/restauração JSON e CSV.
-          </p>
-        </div>
-        <div class="card">
-          <h2>Scanner &amp; Catálogo</h2>
-          <p>
-            Identifique cartas com Câmera IA (chave própria Gemini BYOK) ou busque gratuitamente na
-            TCGdex sem precisar de chave.
-          </p>
-        </div>
-        <div class="card">
-          <h2>Negociação &amp; Vendas</h2>
-          <p>
-            Monte carrinhos de compra ou venda, aplique qualquer % de desconto sobre a referência e
-            compartilhe o resumo pronto.
-          </p>
+      <section class="section" id="como-funciona">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">FLUXO SIMPLES</span>
+            <h2>Da foto ao fechamento do negócio em segundos.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-item">
+              <span class="step-index">1</span>
+              <h3>Catalogue como preferir</h3>
+              <p>
+                Use o scanner em tela cheia, busque pelo nome na TCGdex ou cadastre manualmente com
+                suporte completo offline.
+              </p>
+            </div>
+            <div class="step-item">
+              <span class="step-index">2</span>
+              <h3>Registre estado e fotos reais</h3>
+              <p>
+                Anexe frente e verso direto pela câmera ou galeria para conferir detalhes e provar
+                conservação em qualquer negociação.
+              </p>
+            </div>
+            <div class="step-item">
+              <span class="step-index">3</span>
+              <h3>Simule e compartilhe</h3>
+              <p>
+                Adicione várias cartas ao carrinho, defina a % de desconto da mesa e envie o resumo
+                pronto pelo compartilhamento nativo do Android.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
-
-      <footer>
-        Card Vault (<code>com.dasilvarick.cardvault</code>) é um aplicativo independente e não
-        possui afiliação, patrocínio ou endosso de detentores de marcas de jogos de cartas
-        colecionáveis.
-      </footer>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand-link">
+            <img src="./icon.svg" alt="Card Vault" class="brand-mark" />
+            <span>Card Vault</span>
+          </a>
+          <p>
+            Aplicativo Android independente (<code>com.dasilvarick.cardvault</code>). Marcas, nomes
+            e artes de jogos de cartas pertencem aos seus respectivos proprietários; sem afiliação,
+            patrocínio ou endosso oficial.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="./privacy.html">Política de Privacidade</a>
+          <a href="./terms.html">Termos de Uso</a>
+          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
+            >Suporte</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const tabs = [
+          { btn: document.getElementById('tab-negotiation'), panel: document.getElementById('panel-negotiation') },
+          { btn: document.getElementById('tab-vault'), panel: document.getElementById('panel-vault') },
+        ];
+
+        tabs.forEach((entry) => {
+          entry.btn.addEventListener('click', () => {
+            tabs.forEach((t) => {
+              const active = t === entry;
+              t.btn.setAttribute('aria-selected', String(active));
+              t.panel.classList.toggle('active', active);
+            });
+          });
+        });
+
+        const slider = document.getElementById('demo-discount-slider');
+        const readout = document.getElementById('demo-discount-readout');
+        const label = document.getElementById('demo-neg-label');
+        const totalEl = document.getElementById('demo-neg-total');
+        const baseEl = document.getElementById('demo-neg-base');
+        const priceEls = Array.from(document.querySelectorAll('#panel-negotiation .demo-row-price'));
+        const presetBtns = Array.from(document.querySelectorAll('.demo-preset'));
+
+        const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+
+        function renderDiscount(pct) {
+          const clean = Math.max(0, Math.min(50, Number(pct) || 0));
+          const mult = (100 - clean) / 100;
+          let sumBase = 0;
+
+          priceEls.forEach((el) => {
+            const base = Number(el.getAttribute('data-base')) || 0;
+            sumBase += base;
+            el.textContent = brl.format(base * mult);
+          });
+
+          const finalVal = sumBase * mult;
+          const savedVal = sumBase - finalVal;
+          readout.textContent = clean > 0 ? `−${clean}%` : '0%';
+          label.textContent =
+            clean > 0 ? `Total negociado (−${clean}% da ref.)` : 'Total negociado (valor cheio)';
+          totalEl.textContent = brl.format(finalVal);
+          baseEl.textContent =
+            clean > 0
+              ? `Base ref.: ${brl.format(sumBase)} • Desconto: −${brl.format(savedVal)}`
+              : `Base ref.: ${brl.format(sumBase)} • Sem desconto`;
+
+          slider.value = String(clean);
+          presetBtns.forEach((btn) => {
+            btn.classList.toggle('active', Number(btn.getAttribute('data-pct')) === clean);
+          });
+        }
+
+        slider.addEventListener('input', (e) => renderDiscount(e.target.value));
+        presetBtns.forEach((btn) => {
+          btn.addEventListener('click', () => renderDiscount(btn.getAttribute('data-pct')));
+        });
+      })();
+    </script>
   </body>
 </html>

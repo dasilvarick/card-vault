@@ -3,126 +3,135 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f0a1a" />
+    <meta name="theme-color" content="#0a1214" />
+    <meta
+      name="description"
+      content="Termos de Uso oficiais do aplicativo Card Vault (com.dasilvarick.cardvault) para Android."
+    />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
     <title>Termos de Uso — Card Vault (Android)</title>
-    <style>
-      :root {
-        --bg: #0f0a1a;
-        --surface: #1b1230;
-        --border: #2e214d;
-        --text: #f3effb;
-        --muted: #c2b7db;
-        --accent: #a78bfa;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.65;
-      }
-      .wrap {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 36px 20px 64px;
-      }
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 22px;
-        padding: 28px;
-      }
-      h1 {
-        margin: 0 0 6px;
-        font-size: 24px;
-      }
-      .meta {
-        font-size: 13px;
-        color: var(--accent);
-        margin-bottom: 22px;
-        font-weight: 600;
-      }
-      h2 {
-        font-size: 16px;
-        margin: 22px 0 8px;
-        color: #ffffff;
-      }
-      p,
-      li {
-        font-size: 14px;
-        color: var(--muted);
-      }
-      ul {
-        padding-left: 20px;
-      }
-      a {
-        color: #34d399;
-      }
-      .nav {
-        margin-bottom: 16px;
-        font-size: 13px;
-      }
-    </style>
   </head>
   <body>
-    <main class="wrap">
-      <div class="nav">
-        <a href="./index.html">← Voltar para Card Vault</a> &nbsp;•&nbsp;
-        <a href="./privacy.html">Política de Privacidade</a>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand-link" id="nav-brand">
+          <img src="./icon.svg" alt="Ícone do Card Vault" class="brand-mark" />
+          <span>Card Vault</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="./index.html" class="nav-link" id="nav-home">Visão Geral</a>
+          <a href="./privacy.html" class="nav-link" id="nav-privacy">Privacidade</a>
+          <a href="./terms.html" class="nav-link active" aria-current="page" id="nav-terms"
+            >Termos</a
+          >
+        </nav>
       </div>
+    </header>
 
-      <article class="card">
-        <h1>Termos de Uso — Card Vault</h1>
-        <p class="meta">Última atualização: Novembro de 2026 • Pacote: com.dasilvarick.cardvault</p>
+    <main>
+      <section class="legal-hero">
+        <div class="container">
+          <span class="eyebrow">DOCUMENTAÇÃO LEGAL • GOOGLE PLAY</span>
+          <h1>Termos de Uso</h1>
+          <div class="legal-meta-bar">
+            <span><strong>Aplicativo:</strong> Card Vault (Android)</span>
+            <span><strong>Pacote:</strong> com.dasilvarick.cardvault</span>
+            <span><strong>Atualização:</strong> Novembro de 2026</span>
+          </div>
+        </div>
+      </section>
 
-        <p>Ao instalar ou utilizar o aplicativo <strong>Card Vault</strong>, você concorda com os termos abaixo:</p>
+      <div class="container legal-layout">
+        <aside class="toc" aria-label="Índice dos Termos de Uso">
+          <p class="toc-title">Nesta página</p>
+          <ul class="toc-list">
+            <li><a href="#natureza">1. Finalidade e Afiliação</a></li>
+            <li><a href="#gratuidade">2. Uso Gratuito</a></li>
+            <li><a href="#precificacao">3. Valores de Mercado</a></li>
+            <li><a href="#gemini">4. Chave Gemini (BYOK)</a></li>
+            <li><a href="#backups">5. Backups Locais</a></li>
+          </ul>
+        </aside>
 
-        <h2>1. Finalidade e Isenção de Afiliação</h2>
-        <ul>
-          <li>
-            O <strong>Card Vault</strong> é uma ferramenta independente de catalogação pessoal,
-            precificação e simulação de negociações de cartas colecionáveis (TCG).
-          </li>
-          <li>
-            Marcas, nomes, logotipos e artes de jogos de cartas (incluindo Pokémon e Pokémon TCG)
-            pertencem aos seus respectivos detentores (Nintendo, Creatures Inc., GAME FREAK inc. e
-            The Pokémon Company). Este aplicativo não é afiliado, patrocinado ou endossado por
-            nenhuma dessas empresas.
-          </li>
-        </ul>
+        <article class="legal-article">
+          <div class="summary-callout">
+            <strong>Aplicativo independente</strong>
+            <p>
+              O Card Vault é uma ferramenta independente e gratuita para catalogação pessoal de
+              cartas colecionáveis, sem vínculo com editoras ou detentores de marcas de TCG.
+            </p>
+          </div>
 
-        <h2>2. Uso Gratuito</h2>
-        <p>
-          O <strong>Card Vault</strong> é disponibilizado gratuitamente, sem limite de cartas ou
-          perfis no dispositivo, incluindo scanner, catálogo TCGdex, precificação, negociação e
-          exportação/importação de backups.
-        </p>
+          <h2 id="natureza">1. Finalidade e Isenção de Afiliação</h2>
+          <ul>
+            <li>
+              O <strong>Card Vault</strong> é uma ferramenta independente voltada à catalogação
+              pessoal, acompanhamento patrimonial e simulação de negociações de cartas colecionáveis
+              (TCG).
+            </li>
+            <li>
+              Marcas, nomes, logotipos e artes de jogos de cartas (incluindo Pokémon e Pokémon TCG)
+              pertencem exclusivamente aos seus respectivos detentores (Nintendo, Creatures Inc.,
+              GAME FREAK inc. e The Pokémon Company). Este aplicativo não é afiliado, patrocinado ou
+              endossado por nenhuma dessas empresas.
+            </li>
+          </ul>
 
-        <h2>3. Precificação e Valores de Mercado</h2>
-        <p>
-          As cotações exibidas (TCGdex e atalhos para sites externos de referência) têm caráter
-          exclusivamente informativo. O usuário é o único responsável pelos valores acordados em
-          negociações, compras ou vendas realizadas fora do aplicativo.
-        </p>
+          <h2 id="gratuidade">2. Uso Gratuito</h2>
+          <p>
+            O <strong>Card Vault</strong> é oferecido gratuitamente e sem limite de cartas ou perfis
+            no aparelho, incluindo scanner, busca no catálogo TCGdex, fotos frente e verso, carrinho
+            de negociação e exportação/importação de backups JSON e CSV.
+          </p>
 
-        <h2>4. Uso da Chave Gemini (BYOK)</h2>
-        <p>
-          O reconhecimento de cartas por IA utiliza uma chave de API do Google Gemini fornecida pelo
-          próprio usuário (modelo <em>Bring Your Own Key</em>). O usuário é responsável por manter
-          sua chave segura e respeitar os termos e cotas do Google AI Studio.
-        </p>
+          <h2 id="precificacao">3. Precificação e Valores de Mercado</h2>
+          <p>
+            As referências de preço consultadas (TCGdex e atalhos para sites externos) possuem
+            caráter estritamente informativo. O usuário é o único responsável pelos valores definidos
+            em negociações, trocas, compras ou vendas realizadas fora do aplicativo.
+          </p>
 
-        <h2>5. Responsabilidade por Backups</h2>
-        <p>
-          Como os dados residem exclusivamente no dispositivo do usuário (arquitetura offline-first),
-          recomenda-se exportar backups JSON regularmente antes de trocar, restaurar ou formatar o
-          aparelho.
-        </p>
-      </article>
+          <h2 id="gemini">4. Uso da Chave Gemini (BYOK)</h2>
+          <p>
+            O reconhecimento de cartas por IA utiliza uma chave de API do Google Gemini fornecida
+            opcionalmente pelo próprio usuário (modelo <em>Bring Your Own Key</em>). Cabe ao usuário
+            manter sua chave segura e respeitar os termos e limites de uso do Google AI Studio.
+          </p>
+
+          <h2 id="backups">5. Responsabilidade por Backups</h2>
+          <p>
+            Por adotar arquitetura 100% offline-first com dados armazenados exclusivamente no
+            dispositivo, recomenda-se exportar backups JSON periodicamente antes de trocar, restaurar
+            ou formatar o aparelho.
+          </p>
+        </article>
+      </div>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand-link">
+            <img src="./icon.svg" alt="Card Vault" class="brand-mark" />
+            <span>Card Vault</span>
+          </a>
+          <p>Termos de Uso oficiais do pacote <code>com.dasilvarick.cardvault</code>.</p>
+        </div>
+        <div class="footer-links">
+          <a href="./index.html">Visão Geral</a>
+          <a href="./privacy.html">Política de Privacidade</a>
+          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
+            >Suporte</a
+          >
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

@@ -3,166 +3,167 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f0a1a" />
+    <meta name="theme-color" content="#0a1214" />
+    <meta
+      name="description"
+      content="Política de Privacidade oficial do aplicativo Card Vault (com.dasilvarick.cardvault) para Android — armazenamento 100% local e offline-first."
+    />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
     <title>Política de Privacidade — Card Vault (Android)</title>
-    <style>
-      :root {
-        --bg: #0f0a1a;
-        --surface: #1b1230;
-        --border: #2e214d;
-        --text: #f3effb;
-        --muted: #c2b7db;
-        --accent: #34d399;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.65;
-      }
-      .wrap {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 36px 20px 64px;
-      }
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 22px;
-        padding: 28px;
-      }
-      h1 {
-        margin: 0 0 6px;
-        font-size: 24px;
-      }
-      .meta {
-        font-size: 13px;
-        color: var(--accent);
-        margin-bottom: 22px;
-        font-weight: 600;
-      }
-      h2 {
-        font-size: 16px;
-        margin: 22px 0 8px;
-        color: #ffffff;
-      }
-      p,
-      li {
-        font-size: 14px;
-        color: var(--muted);
-      }
-      ul {
-        padding-left: 20px;
-      }
-      code {
-        background: rgba(0, 0, 0, 0.35);
-        padding: 2px 6px;
-        border-radius: 6px;
-        font-size: 12px;
-        color: #e9d5ff;
-      }
-      a {
-        color: var(--accent);
-      }
-      .nav {
-        margin-bottom: 16px;
-        font-size: 13px;
-      }
-    </style>
   </head>
   <body>
-    <main class="wrap">
-      <div class="nav">
-        <a href="./index.html">← Voltar para Card Vault</a> &nbsp;•&nbsp;
-        <a href="./terms.html">Termos de Uso</a>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand-link" id="nav-brand">
+          <img src="./icon.svg" alt="Ícone do Card Vault" class="brand-mark" />
+          <span>Card Vault</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="./index.html" class="nav-link" id="nav-home">Visão Geral</a>
+          <a href="./privacy.html" class="nav-link active" aria-current="page" id="nav-privacy"
+            >Privacidade</a
+          >
+          <a href="./terms.html" class="nav-link" id="nav-terms">Termos</a>
+        </nav>
       </div>
+    </header>
 
-      <article class="card">
-        <h1>Política de Privacidade — Card Vault</h1>
-        <p class="meta">Última atualização: Novembro de 2026 • Pacote: com.dasilvarick.cardvault</p>
+    <main>
+      <section class="legal-hero">
+        <div class="container">
+          <span class="eyebrow">DOCUMENTAÇÃO LEGAL • GOOGLE PLAY</span>
+          <h1>Política de Privacidade</h1>
+          <div class="legal-meta-bar">
+            <span><strong>Aplicativo:</strong> Card Vault (Android)</span>
+            <span><strong>Pacote:</strong> com.dasilvarick.cardvault</span>
+            <span><strong>Atualização:</strong> Novembro de 2026</span>
+          </div>
+        </div>
+      </section>
 
-        <p>
-          O <strong>Card Vault</strong> é um aplicativo Android com arquitetura
-          <strong>100% Offline-First</strong> para organização, catalogação, precificação e
-          negociação de coleções de cartas colecionáveis (TCG).
-        </p>
+      <div class="container legal-layout">
+        <aside class="toc" aria-label="Índice da Política de Privacidade">
+          <p class="toc-title">Nesta página</p>
+          <ul class="toc-list">
+            <li><a href="#armazenamento">1. Coleta e Armazenamento</a></li>
+            <li><a href="#camera">2. Câmera e Fotos</a></li>
+            <li><a href="#terceiros">3. Integrações Opcionais</a></li>
+            <li><a href="#exclusao">4. Backup e Exclusão</a></li>
+            <li><a href="#contato">5. Contato e Suporte</a></li>
+          </ul>
+        </aside>
 
-        <h2>1. Coleta e Armazenamento de Dados</h2>
-        <ul>
-          <li>
-            <strong>Armazenamento 100% local:</strong> todos os dados do seu acervo (cartas, fotos
-            reais frente e verso, preços, perfis/coleções, carrinho de negociação e preferências)
-            são armazenados exclusivamente no seu dispositivo por meio do banco de dados local
-            (<code>IndexedDB</code> / <code>localStorage</code>).
-          </li>
-          <li>
-            <strong>Sem servidores próprios e sem login:</strong> o desenvolvedor não mantém banco
-            de dados remoto, não exige criação de conta, não coleta dados pessoais identificáveis e
-            não vende ou compartilha seu acervo com terceiros.
-          </li>
-        </ul>
+        <article class="legal-article">
+          <div class="summary-callout">
+            <strong>Resumo direto</strong>
+            <p>
+              O Card Vault funciona 100% localmente no seu celular. Não exigimos login, não temos
+              servidor próprio de banco de dados e não coletamos, vendemos ou rastreamos seu acervo.
+            </p>
+          </div>
 
-        <h2>2. Câmera e Seletor de Fotos</h2>
-        <ul>
-          <li>
-            A permissão de câmera (<code>android.permission.CAMERA</code>) e o seletor de fotos
-            nativo do Android são utilizados exclusivamente quando você opta por escanear uma carta
-            ou anexar fotos reais (frente e verso) da sua carta física.
-          </li>
-          <li>Nenhuma imagem é capturada ou enviada em segundo plano.</li>
-        </ul>
+          <h2 id="armazenamento">1. Coleta e Armazenamento de Dados</h2>
+          <ul>
+            <li>
+              <strong>Armazenamento 100% local:</strong> todos os dados da sua coleção (cartas,
+              fotos reais frente e verso, preços, perfis/coleções, carrinho de negociação e
+              preferências) ficam gravados exclusivamente no seu aparelho por meio de armazenamento
+              local (<code>IndexedDB</code> e <code>localStorage</code>).
+            </li>
+            <li>
+              <strong>Sem servidores próprios e sem conta:</strong> o desenvolvedor não opera banco
+              de dados remoto, não exige cadastro ou login e não coleta dados pessoais
+              identificáveis.
+            </li>
+          </ul>
 
-        <h2>3. Integrações Opcionais de Terceiros</h2>
-        <ul>
-          <li>
-            <strong>TCGdex API (<code>api.tcgdex.net</code>):</strong> consultada diretamente pelo
-            aplicativo para buscar metadados públicos de cartas, artes e referências de mercado, com
-            cache local para uso offline.
-          </li>
-          <li>
-            <strong>Cotações cambiais públicas:</strong> consultadas em APIs públicas (AwesomeAPI /
-            Frankfurter) apenas para conversão USD/EUR → BRL, sem envio de dados pessoais.
-          </li>
-          <li>
-            <strong>Google Gemini API (BYOK — Opcional):</strong> caso você opte por configurar sua
-            própria chave gratuita do Google AI Studio nas Configurações, a foto recortada da carta
-            é enviada diretamente do seu aparelho para a API do Google Gemini somente para
-            identificar a carta. <strong>Sua chave API fica salva apenas localmente</strong> e nunca
-            é incluída em backups JSON exportados.
-          </li>
-          <li>
-            <strong>Links externos (Marketplaces):</strong> os atalhos de consulta externa apenas
-            abrem páginas públicas no navegador do aparelho.
-          </li>
-        </ul>
+          <h2 id="camera">2. Permissão de Câmera e Seletor de Fotos</h2>
+          <ul>
+            <li>
+              A permissão de câmera (<code>android.permission.CAMERA</code>) e o seletor de fotos
+              nativo do sistema Android (<em>Photo Picker</em>) são utilizados exclusivamente quando
+              você escolhe escanear uma carta ou anexar fotos reais (frente e verso) da sua carta
+              física.
+            </li>
+            <li>Nenhuma imagem é capturada, analisada ou enviada em segundo plano.</li>
+          </ul>
 
-        <h2>4. Compartilhamento, Backup e Exclusão</h2>
-        <ul>
-          <li>
-            Você pode exportar sua coleção em JSON ou CSV e compartilhar listas formatadas a
-            qualquer momento usando o compartilhamento nativo do Android.
-          </li>
-          <li>
-            Como todos os dados são locais, basta limpar os dados do aplicativo nas configurações do
-            Android ou desinstalar o <strong>Card Vault</strong> para excluir permanentemente todas
-            as informações armazenadas.
-          </li>
-        </ul>
+          <h2 id="terceiros">3. Integrações Opcionais de Terceiros</h2>
+          <ul>
+            <li>
+              <strong>TCGdex API (<code>api.tcgdex.net</code>):</strong> consultada diretamente pelo
+              aplicativo para obter metadados públicos de cartas, imagens e referências de mercado,
+              com cache local para funcionamento offline.
+            </li>
+            <li>
+              <strong>Cotações cambiais públicas:</strong> consultadas em serviços públicos
+              (AwesomeAPI / Frankfurter) apenas para conversão USD/EUR → BRL, sem envio de dados
+              pessoais.
+            </li>
+            <li>
+              <strong>Google Gemini API (BYOK — Opcional):</strong> caso você decida informar sua
+              própria chave gratuita do Google AI Studio em <em>Ajustes</em>, a imagem recortada da
+              carta é enviada diretamente do seu celular para a API do Google Gemini apenas para
+              identificação visual. <strong>Sua chave permanece salva somente no dispositivo</strong>
+              e nunca é incluída em arquivos de backup JSON.
+            </li>
+            <li>
+              <strong>Links externos:</strong> atalhos para sites públicos de referência apenas
+              abrem o navegador do dispositivo fora do aplicativo.
+            </li>
+          </ul>
 
-        <h2>5. Contato e Suporte</h2>
-        <p>
-          Para dúvidas sobre privacidade ou solicitações de suporte, utilize o e-mail de contato do
-          desenvolvedor listado na ficha da Google Play Store ou abra uma issue em
-          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
-            >github.com/dasilvarick/card-vault</a
-          >.
-        </p>
-      </article>
+          <h2 id="exclusao">4. Compartilhamento, Backup e Exclusão de Dados</h2>
+          <ul>
+            <li>
+              Você tem controle total para exportar seu acervo em JSON ou CSV e compartilhar listas
+              usando o compartilhamento nativo do Android.
+            </li>
+            <li>
+              Para excluir definitivamente todos os dados armazenados, basta limpar os dados do
+              aplicativo nas configurações do Android ou desinstalar o <strong>Card Vault</strong>.
+            </li>
+          </ul>
+
+          <h2 id="contato">5. Contato e Suporte</h2>
+          <p>
+            Em caso de dúvidas sobre esta Política de Privacidade ou solicitações de suporte, entre
+            em contato pelo e-mail do desenvolvedor listado na ficha oficial da Google Play Store ou
+            abra uma issue em
+            <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
+              >github.com/dasilvarick/card-vault</a
+            >.
+          </p>
+        </article>
+      </div>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand-link">
+            <img src="./icon.svg" alt="Card Vault" class="brand-mark" />
+            <span>Card Vault</span>
+          </a>
+          <p>
+            Política de Privacidade oficial do pacote <code>com.dasilvarick.cardvault</code>.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="./index.html">Visão Geral</a>
+          <a href="./terms.html">Termos de Uso</a>
+          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
+            >Suporte</a
+          >
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
