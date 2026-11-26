@@ -32,7 +32,7 @@
 
 - **Acervo 100% Local (Offline-First):** comece gratuitamente com até **10 cartas** (e até 2 perfis) salvos no aparelho (`IndexedDB`), ou desbloqueie cartas e perfis ilimitados com o **Pro Vitalício (R$ 20,00 — pagamento único via Google Play)**.
 - **Fotos Reais Frente e Verso:** anexe fotos reais diretamente na ficha de cada carta e visualize rapidamente ao expandir.
-- **Scanner Inteligente &amp; Catálogo Gratuito:** câmera com auto-captura (usando sua própria chave Gemini BYOK) ou busca direta gratuita na TCGdex sem precisar de chave.
+- **Scanner Inteligente &amp; Catálogo TCGdex:** câmera com auto-captura (usando sua própria chave Gemini BYOK) ou busca direta no catálogo público TCGdex sem precisar de chave de IA.
 - **Módulo de Negociação com Carrinho:** simule compras e vendas com múltiplas cartas, aplique qualquer `%` de desconto sobre a referência de mercado e compartilhe o resumo pronto.
 
 ---
