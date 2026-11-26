@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Catalogação pessoal, fotos frente e verso, cotações e carrinho de negociação com desconto flexível.</strong><br/>
-  100% Offline-First • Sem Login • Gratuito
+  100% Offline-First • Até 10 Cartas Grátis • Pro Vitalício R$ 20,00
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ## Destaques do Aplicativo
 
-- **Acervo 100% Local (Offline-First):** perfis e pastas ilimitados salvos no próprio aparelho (`IndexedDB`), com exportação e importação em JSON e CSV.
+- **Acervo 100% Local (Offline-First):** comece gratuitamente com até **10 cartas** (e até 2 perfis) salvos no aparelho (`IndexedDB`), ou desbloqueie cartas e perfis ilimitados com o **Pro Vitalício (R$ 20,00 — pagamento único via Google Play)**.
 - **Fotos Reais Frente e Verso:** anexe fotos reais diretamente na ficha de cada carta e visualize rapidamente ao expandir.
 - **Scanner Inteligente &amp; Catálogo Gratuito:** câmera com auto-captura (usando sua própria chave Gemini BYOK) ou busca direta gratuita na TCGdex sem precisar de chave.
 - **Módulo de Negociação com Carrinho:** simule compras e vendas com múltiplas cartas, aplique qualquer `%` de desconto sobre a referência de mercado e compartilhe o resumo pronto.
