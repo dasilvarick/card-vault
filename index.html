@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f0a1a" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <title>Card Vault — Acervo &amp; Negociação de Cartas TCG</title>
+    <style>
+      :root {
+        --bg: #0f0a1a;
+        --surface: #1b1230;
+        --border: #2e214d;
+        --text: #f3effb;
+        --muted: #b3a7cf;
+        --accent: #10b981;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #1f1438 0%, var(--bg) 55%);
+        color: var(--text);
+        min-height: 100vh;
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+      .hero {
+        background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(124, 58, 237, 0.14));
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 28px;
+        margin-bottom: 24px;
+      }
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 14px;
+      }
+      .brand-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        border: 1px solid rgba(16, 185, 129, 0.45);
+        flex-shrink: 0;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 700;
+        color: #6ee7b7;
+        background: rgba(16, 185, 129, 0.15);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        border-radius: 999px;
+        padding: 3px 10px;
+        margin-bottom: 4px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+      }
+      p {
+        color: var(--muted);
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 16px;
+        color: var(--text);
+      }
+      .card p {
+        font-size: 13px;
+        margin: 0;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 18px;
+        border-radius: 14px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #10b981, #059669);
+        color: #06191e;
+      }
+      .btn-secondary {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 12px;
+        color: var(--muted);
+        border-top: 1px solid var(--border);
+        padding-top: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="brand-row">
+          <img src="./icon.svg" alt="Card Vault" class="brand-icon" />
+          <div>
+            <span class="badge">Android • 100% Offline-First • Gratuito</span>
+            <h1>Card Vault</h1>
+          </div>
+        </div>
+        <p>
+          Organize sua coleção de cartas colecionáveis (TCG), anexe fotos frente e verso, consulte
+          referências de mercado e simule negociações com carrinho e desconto flexível.
+        </p>
+        <div class="links">
+          <a class="btn btn-primary" href="./privacy.html">Política de Privacidade</a>
+          <a class="btn btn-secondary" href="./terms.html">Termos de Uso</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Acervo Local Seguro</h2>
+          <p>
+            Seus dados ficam salvos exclusivamente no seu celular (IndexedDB), com múltiplos perfis
+            e backup/restauração JSON e CSV.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Scanner &amp; Catálogo</h2>
+          <p>
+            Identifique cartas com Câmera IA (chave própria Gemini BYOK) ou busque gratuitamente na
+            TCGdex sem precisar de chave.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Negociação &amp; Vendas</h2>
+          <p>
+            Monte carrinhos de compra ou venda, aplique qualquer % de desconto sobre a referência e
+            compartilhe o resumo pronto.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        Card Vault (<code>com.dasilvarick.cardvault</code>) é um aplicativo independente e não
+        possui afiliação, patrocínio ou endosso de detentores de marcas de jogos de cartas
+        colecionáveis.
+      </footer>
+    </main>
+  </body>
+</html>

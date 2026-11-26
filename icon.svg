@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#0f3b40" />
+      <stop offset="55%" stop-color="#082025" />
+      <stop offset="100%" stop-color="#041115" />
+    </radialGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="45%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <linearGradient id="cardFace" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#134e4a" />
+      <stop offset="50%" stop-color="#0b2f34" />
+      <stop offset="100%" stop-color="#06191e" />
+    </linearGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+
+    <linearGradient id="pokeTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <linearGradient id="pokeBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="holoSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="40%" stop-color="#5eead4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="136" y="84" width="240" height="344" rx="28" />
+    </clipPath>
+
+    <clipPath id="ballClip">
+      <circle cx="256" cy="256" r="68" />
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#bg)" />
+
+  <!-- Subtle radial scanner rings -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#14b8a6" stroke-opacity="0.14" stroke-width="2" />
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#14b8a6" stroke-opacity="0.09" stroke-width="1.5" stroke-dasharray="10 10" />
+
+  <!-- Camera scanner corner brackets (emerald-gold) -->
+  <g stroke="url(#goldGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.92">
+    <path d="M90 144 V104 Q90 90 104 90 H144" />
+    <path d="M368 90 H408 Q422 90 422 104 V144" />
+    <path d="M422 368 V408 Q422 422 408 422 H368" />
+    <path d="M144 422 H104 Q90 422 90 408 V368" />
+  </g>
+
+  <!-- Main Emerald/Gold Armored Trading Card -->
+  <g filter="url(#softShadow)">
+    <rect x="136" y="84" width="240" height="344" rx="28" fill="url(#cardFace)" stroke="url(#emeraldGrad)" stroke-width="10" />
+    <!-- Holographic diagonal sheen -->
+    <polygon points="136,84 320,84 195,428 136,428" fill="url(#holoSheen)" clip-path="url(#cardClip)" />
+    <!-- Inner golden trim -->
+    <rect x="154" y="102" width="204" height="308" rx="18" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.45" stroke-width="3.5" />
+  </g>
+
+  <!-- Emerald-White Pokeball Vault Seal -->
+  <g filter="url(#softShadow)">
+    <!-- Outer gold vault ring -->
+    <circle cx="256" cy="256" r="82" fill="#071a1f" stroke="url(#goldGrad)" stroke-width="12" />
+    <!-- Vault lugs -->
+    <g stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round">
+      <line x1="256" y1="168" x2="256" y2="184" />
+      <line x1="256" y1="328" x2="256" y2="344" />
+      <line x1="168" y1="256" x2="184" y2="256" />
+      <line x1="328" y1="256" x2="344" y2="256" />
+    </g>
+    <!-- Pokeball halves -->
+    <g clip-path="url(#ballClip)">
+      <rect x="188" y="188" width="136" height="68" fill="url(#pokeTop)" />
+      <rect x="188" y="256" width="136" height="68" fill="url(#pokeBottom)" />
+      <!-- Horizontal vault bar -->
+      <rect x="184" y="247" width="144" height="18" fill="#06191e" />
+      <rect x="184" y="252" width="144" height="8" fill="url(#goldGrad)" />
+    </g>
+    <!-- Inner Pokeball rim -->
+    <circle cx="256" cy="256" r="68" fill="none" stroke="#06191e" stroke-width="5" />
+    <!-- Center vault lock button -->
+    <circle cx="256" cy="256" r="24" fill="#06191e" stroke="url(#goldGrad)" stroke-width="7" />
+    <circle cx="256" cy="256" r="10" fill="#5eead4" filter="url(#glow)" />
+  </g>
+
+  <!-- Subtle top & bottom card accent dots -->
+  <g fill="url(#goldGrad)" opacity="0.85">
+    <circle cx="176" cy="124" r="5" />
+    <circle cx="336" cy="124" r="5" />
+    <circle cx="176" cy="388" r="5" />
+    <circle cx="336" cy="388" r="5" />
+  </g>
+</svg>
