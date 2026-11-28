@@ -6,12 +6,12 @@
     <meta name="theme-color" content="#0a1214" />
     <meta
       name="description"
-      content="Card Vault para Android — Organize seu acervo de cartas colecionáveis offline-first, anexe fotos frente e verso, consulte cotações e simule negociações com desconto flexível."
+      content="Card Vault para Android — Organize seu acervo de cartas colecionáveis offline-first, escaneie em 9 idiomas com IA ou TCGdex por número, anexe fotos frente e verso e negocie com desconto flexível."
     />
     <meta property="og:title" content="Card Vault — Acervo &amp; Negociação de Cartas TCG" />
     <meta
       property="og:description"
-      content="Aplicativo Android 100% offline-first para catalogação, fotos frente/verso e carrinho de negociação. Comece grátis com até 10 cartas ou desbloqueie o Pro Vitalício por R$ 20,00."
+      content="Aplicativo Android 100% offline-first com Scanner IA (9 idiomas), busca TCGdex por número, modo Consultar, fotos frente/verso na moldura e carrinho de negociação. Comece grátis com até 10 cartas ou Pro Vitalício R$ 20,00."
     />
     <meta property="og:image" content="https://dasilvarick.github.io/card-vault/banner.png" />
     <meta property="og:type" content="website" />
@@ -33,6 +33,7 @@
           <span>Card Vault</span>
         </a>
         <nav class="nav-links" aria-label="Navegação principal">
+          <a href="#videos" class="nav-link" id="nav-videos">Vídeos</a>
           <a href="#recursos" class="nav-link hide-xs" id="nav-features">Recursos</a>
           <a href="#como-funciona" class="nav-link hide-xs" id="nav-workflow">Como funciona</a>
           <a href="./privacy.html" class="nav-link" id="nav-privacy">Privacidade</a>
@@ -49,16 +50,17 @@
             <h1>Organize, avalie e negocie seu acervo de cartas.</h1>
             <p class="hero-lead">
               O Card Vault coloca sua coleção inteira no bolso sem exigir cadastro ou servidores
-              externos. Catalogação rápida por câmera, fotos frente e verso, acompanhamento de
-              patrimônio e carrinho de negociação com desconto flexível.
+              externos. Scanner inteligente em 9 idiomas com recorte na moldura, modo Consultar
+              para verificar duplicatas na hora, pastas automáticas por coleção e carrinho de
+              negociação pronto para o WhatsApp.
             </p>
 
             <div class="cta-row">
-              <a href="#recursos" class="btn btn-primary" id="hero-explore-btn">
-                Conhecer recursos
+              <a href="#videos" class="btn btn-primary" id="hero-video-btn">
+                ▶ Assistir apresentação narrada
               </a>
-              <a href="./privacy.html" class="btn btn-secondary" id="hero-privacy-btn">
-                Política de Privacidade
+              <a href="#recursos" class="btn btn-secondary" id="hero-explore-btn">
+                Conhecer recursos
               </a>
             </div>
 
@@ -69,7 +71,7 @@
               </div>
               <div class="trust-stat">
                 <strong>Até 10 Cartas Grátis</strong>
-                <span>Teste sem login ou cartão</span>
+                <span>2 perfis e todos os recursos</span>
               </div>
               <div class="trust-stat">
                 <strong>Pro R$ 20</strong>
@@ -86,7 +88,7 @@
                     <img src="./icon.svg" alt="" />
                     <span>Card Vault</span>
                   </div>
-                  <span class="phone-version">v1.5.0</span>
+                  <span class="phone-version">v1.10.0</span>
                 </div>
 
                 <div class="demo-tabs" role="tablist" aria-label="Modo de visualização">
@@ -182,7 +184,7 @@
                     <div class="demo-row">
                       <div>
                         <div class="demo-row-name">Lâmina Esmeralda Full Art</div>
-                        <div class="demo-row-meta">NM • 1x • Pasta Principal</div>
+                        <div class="demo-row-meta">NM • 1x • Pasta da Coleção</div>
                       </div>
                       <div class="demo-row-price">R$ 310,00</div>
                     </div>
@@ -196,6 +198,127 @@
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="videos">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">APRESENTAÇÃO NARRADA &amp; TUTORIAIS</span>
+            <h2>Veja todas as funções do Card Vault na prática.</h2>
+            <p>
+              Assista à apresentação completa narrada em português ou escolha um dos tutoriais
+              rápidos abaixo para dominar cada recurso em menos de 30 segundos.
+            </p>
+          </div>
+
+          <div class="video-showcase">
+            <div class="video-player-card">
+              <div class="video-frame">
+                <video
+                  id="featured-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="./videos/poster-apresentacao.jpg"
+                >
+                  <source
+                    src="./videos/card-vault-apresentacao-completa-narrada.mp4"
+                    type="video/mp4"
+                  />
+                  Seu navegador não suporta reprodução de vídeo HTML5.
+                </video>
+              </div>
+              <div class="video-meta-bar">
+                <span class="video-meta-title" id="video-active-title">
+                  Apresentação Completa Narrada
+                </span>
+                <a
+                  id="video-download-btn"
+                  href="./videos/card-vault-apresentacao-completa-narrada.mp4"
+                  download
+                  class="video-download-link"
+                >
+                  ⬇ Baixar MP4
+                </a>
+              </div>
+            </div>
+
+            <div class="video-playlist" role="list" aria-label="Lista de vídeos do Card Vault">
+              <button
+                type="button"
+                class="video-item active"
+                data-src="./videos/card-vault-apresentacao-completa-narrada.mp4"
+                data-poster="./videos/poster-apresentacao.jpg"
+                data-title="Apresentação Completa Narrada"
+              >
+                <div class="video-item-top">
+                  <span class="video-item-tag">★ Tour Completo • Narrado PT-BR</span>
+                  <span class="video-item-dur">2m50s</span>
+                </div>
+                <h3>Apresentação Completa do Card Vault</h3>
+                <p>
+                  Tour narrado por todas as telas: Painel Patrimonial, Acervo e pastas automáticas,
+                  Scanner 3 modos (Coleção, Consultar, Negociação), 9 idiomas, Fotos Frente/Verso,
+                  Graduadas, Carrinho WhatsApp, 10 temas e planos.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                class="video-item"
+                data-src="./videos/card-vault-tutorial-precos-28s.mp4"
+                data-poster="./videos/poster-precos.jpg"
+                data-title="Tutorial: Pesquisar e Corrigir Preços"
+              >
+                <div class="video-item-top">
+                  <span class="video-item-tag">Tutorial 01 • Cotações</span>
+                  <span class="video-item-dur">28s</span>
+                </div>
+                <h3>Carta sem preço ou valor incorreto?</h3>
+                <p>
+                  Aprenda em 3 passos como usar os 6 sites da Consulta Rápida de Mercado e preencher
+                  o campo Ajustado / Real (R$) para manter seu patrimônio sempre exato.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                class="video-item"
+                data-src="./videos/card-vault-tutorial-gemini-25s.mp4"
+                data-poster="./videos/poster-gemini.jpg"
+                data-title="Tutorial: Chave Gemini Grátis (BYOK)"
+              >
+                <div class="video-item-top">
+                  <span class="video-item-tag">Tutorial 02 • Scanner IA</span>
+                  <span class="video-item-dur">25s</span>
+                </div>
+                <h3>Como configurar sua chave Gemini gratuita</h3>
+                <p>
+                  Passo a passo para gerar sua própria chave gratuita no Google AI Studio e ativar o
+                  reconhecimento por câmera em 9 idiomas direto no aparelho.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                class="video-item"
+                data-src="./videos/card-vault-tutorial-pro-tester-22s.mp4"
+                data-poster="./videos/poster-pro.jpg"
+                data-title="Tutorial: Ativar Pro para Testadores"
+              >
+                <div class="video-item-top">
+                  <span class="video-item-tag">Tutorial 03 • Teste Fechado</span>
+                  <span class="video-item-dur">22s</span>
+                </div>
+                <h3>Como ativar o Pro Vitalício no Teste Fechado</h3>
+                <p>
+                  Guia rápido para testadores convidados desbloquearem cartas e perfis ilimitados
+                  com cartão de teste do Google Play (sem cobrança real).
+                </p>
+              </button>
             </div>
           </div>
         </div>
@@ -215,41 +338,63 @@
           <div class="feature-grid">
             <article class="feature-card">
               <span class="feature-num">01</span>
-              <h3>Acervo Offline &amp; Fotos Frente e Verso</h3>
+              <h3>Scanner 3 Modos &amp; 9 Idiomas</h3>
               <p>
-                Organize cartas em múltiplos perfis e pastas, registre estado de conservação (M a
-                D), acabamento, graduação e anexe fotos reais de frente e verso visíveis em 1 toque
-                ao expandir a carta.
+                Alterne entre <strong>Coleção</strong>, <strong>Consultar</strong> (verifica na hora
+                se você já tem a carta e soma +1 cópia) e <strong>Negociação</strong>. Reconhecimento
+                IA em PT, EN, JP, Chinês (ZH), Coreano (KO) e europeus — ou busca gratuita na TCGdex
+                por nome ou apenas pelo número no rodapé (ex: <code>092/080</code>).
               </p>
             </article>
 
             <article class="feature-card">
               <span class="feature-num">02</span>
-              <h3>Scanner Câmera IA &amp; Catálogo TCGdex</h3>
+              <h3>Moldura Precisa &amp; Fotos Frente e Verso</h3>
               <p>
-                Aponte a câmera com detecção inteligente de moldura usando sua própria chave Gemini
-                (BYOK) ou pesquise diretamente no catálogo público da TCGdex sem precisar de chave
-                de IA.
+                Recorte automático exatamente na moldura da carta tanto no Scanner principal quanto
+                ao fotografar <strong>Frente e Verso reais</strong>. Compare com a arte oficial em 1
+                toque ou use sua própria foto real como capa no acervo.
               </p>
             </article>
 
             <article class="feature-card">
               <span class="feature-num">03</span>
-              <h3>Carrinho de Negociação &amp; Lista de Vendas</h3>
+              <h3>Pastas Automáticas &amp; Filtros Completos</h3>
               <p>
-                Monte carrinhos para comprar cartas novas ou vender itens do seu acervo, aplique
-                qualquer porcentagem de desconto sobre a referência de mercado e compartilhe o
-                resumo formatado no WhatsApp ou CSV.
+                Cada nova carta cria e organiza automaticamente uma pasta com o nome da
+                <strong>Coleção / Set</strong>, com botão de 1 toque para organizar cartas antigas.
+                Filtre o acervo por pasta, idioma, estado (M a D), acabamento, raridade, à venda ou
+                duplicatas.
               </p>
             </article>
 
             <article class="feature-card">
               <span class="feature-num">04</span>
-              <h3>Privacidade Real &amp; Backup Portátil</h3>
+              <h3>Cotações, Graduadas &amp; 6 Marketplaces</h3>
               <p>
-                Seus dados nunca saem do aparelho sem sua ação. Exporte e restaure backups completos
-                em JSON ou planilhas CSV a qualquer momento — sua chave API pessoal nunca é incluída
-                nos arquivos exportados.
+                Preços automáticos pela TCGdex com câmbio atualizado e estimativas por nota para
+                graduadas <strong>PSA, BGS, CGC e MANA</strong>. Atalhos prontos na Consulta Rápida
+                para LigaPokémon, MYP Cards, Cardmarket, TCGplayer, PriceCharting e eBay Vendidos.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-num">05</span>
+              <h3>Carrinho de Negociação &amp; WhatsApp</h3>
+              <p>
+                Avalie cartas por condição física, misture cartas do seu acervo com cartas de
+                terceiros escaneadas na hora, aplique desconto flexível no lote, compartilhe a
+                proposta pronta no WhatsApp e salve compras no acervo em 1 toque.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-num">06</span>
+              <h3>10 Temas, Perfis Isolados &amp; Backup</h3>
+              <p>
+                Personalize com 10 temas claros e escuros, separe coleções em perfis isolados (com
+                exclusão segura e confirmação) e faça backup completo em JSON ou planilha CSV — seus
+                dados nunca saem do aparelho sem sua ação.
               </p>
             </article>
           </div>
@@ -266,26 +411,26 @@
           <div class="steps-grid">
             <div class="step-item">
               <span class="step-index">1</span>
-              <h3>Catalogue como preferir</h3>
+              <h3>Escaneie, consulte ou busque por número</h3>
               <p>
-                Use o scanner em tela cheia, busque pelo nome na TCGdex ou cadastre manualmente com
-                suporte completo offline.
+                Use a Câmera IA com recorte justo na moldura, consulte se a carta já está no seu
+                acervo ou pesquise na TCGdex apenas pelo número do rodapé.
               </p>
             </div>
             <div class="step-item">
               <span class="step-index">2</span>
-              <h3>Registre estado e fotos reais</h3>
+              <h3>Anexe fotos reais e ajuste a cotação</h3>
               <p>
-                Anexe frente e verso direto pela câmera ou galeria para conferir detalhes e provar
-                conservação em qualquer negociação.
+                Fotografe frente e verso no mesmo enquadramento, confira o preço nos 6 marketplaces
+                em 1 toque e organize tudo automaticamente por Coleção / Set.
               </p>
             </div>
             <div class="step-item">
               <span class="step-index">3</span>
-              <h3>Simule e compartilhe</h3>
+              <h3>Simule lotes e compartilhe no WhatsApp</h3>
               <p>
-                Adicione várias cartas ao carrinho, defina a % de desconto da mesa e envie o resumo
-                pronto pelo compartilhamento nativo do Android.
+                Adicione cartas ao carrinho de negociação, defina a % de desconto da mesa e envie o
+                resumo pronto pelo compartilhamento nativo do Android.
               </p>
             </div>
           </div>
@@ -308,6 +453,7 @@
         </div>
 
         <div class="footer-links">
+          <a href="#videos">Vídeos</a>
           <a href="./privacy.html">Política de Privacidade</a>
           <a href="./terms.html">Termos de Uso</a>
           <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
@@ -375,6 +521,33 @@
         slider.addEventListener('input', (e) => renderDiscount(e.target.value));
         presetBtns.forEach((btn) => {
           btn.addEventListener('click', () => renderDiscount(btn.getAttribute('data-pct')));
+        });
+
+        // Interactive Video Playlist Switcher
+        const videoEl = document.getElementById('featured-video');
+        const videoTitleEl = document.getElementById('video-active-title');
+        const videoDlEl = document.getElementById('video-download-btn');
+        const playlistBtns = Array.from(document.querySelectorAll('.video-item'));
+
+        playlistBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const src = btn.getAttribute('data-src');
+            const poster = btn.getAttribute('data-poster');
+            const title = btn.getAttribute('data-title');
+            if (!src || !videoEl) return;
+
+            playlistBtns.forEach((b) => b.classList.toggle('active', b === btn));
+            videoEl.pause();
+            if (poster) videoEl.setAttribute('poster', poster);
+            const sourceEl = videoEl.querySelector('source');
+            if (sourceEl) sourceEl.setAttribute('src', src);
+            videoEl.setAttribute('src', src);
+            videoEl.load();
+            void videoEl.play().catch(() => {});
+
+            if (videoTitleEl && title) videoTitleEl.textContent = title;
+            if (videoDlEl) videoDlEl.setAttribute('href', src);
+          });
         });
       })();
     </script>
