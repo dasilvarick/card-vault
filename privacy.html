@@ -99,9 +99,16 @@
           <h2 id="terceiros">3. Integrações Opcionais de Terceiros</h2>
           <ul>
             <li>
-              <strong>TCGdex API (<code>api.tcgdex.net</code>):</strong> consultada diretamente pelo
-              aplicativo para obter metadados públicos de cartas, imagens e referências de mercado,
-              com cache local para funcionamento offline.
+              <strong>Catálogos públicos de cartas e cotações (<code>api.tcgdex.net</code>, <code>tcgcsv.com</code> e CDNs de imagem):</strong>
+              consultados diretamente pelo aplicativo em modo somente leitura para obter metadados
+              públicos de cartas, artes e referências internacionais de mercado (EN e JP), com cache
+              local para funcionamento offline e sem envio de dados pessoais.
+            </li>
+            <li>
+              <strong>PokéAPI (<code>pokeapi.co</code> — recurso Dex de Colecionador):</strong>
+              consultada sob demanda em modo somente leitura para exibir informações públicas das
+              espécies (tipos, estatísticas base, evoluções e arte oficial), armazenadas em cache
+              local no aparelho por 30 dias.
             </li>
             <li>
               <strong>Cotações cambiais públicas:</strong> consultadas em serviços públicos
