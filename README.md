@@ -36,7 +36,7 @@
 | :--- | :---: | :--- |
 | **Apresentação Completa Narrada v1.14 (PT-BR)** | 3m23s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-apresentacao-completa-narrada.mp4) |
 | **Destaque: Dex de Colecionador + Conquista de Temas (Pro)** | 1m23s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-dex-conquistas-temas.mp4) |
-| **Tutorial: Pesquisar e Corrigir Preços (6 Sites)** | 28s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-tutorial-precos-28s.mp4) |
+| **Tutorial: Preços (6 Sites), Buscar Imagem &amp; Valor Real (v1.14)** | 54s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-tutorial-precos-28s.mp4) |
 | **Tutorial: Configurar Chave Gemini Grátis** | 25s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-tutorial-gemini-25s.mp4) |
 | **Tutorial: Ativar Pro no Teste Fechado** | 22s | [Assistir / Baixar MP4](https://dasilvarick.github.io/card-vault/videos/card-vault-tutorial-pro-tester-22s.mp4) |
 
