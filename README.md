@@ -29,9 +29,9 @@
 ---
 
 <a id="veja-o-app-por-dentro"></a>
-## Veja o App por Dentro (Versão 1.15.0)
+## Veja o App por Dentro
 
-Prints reais capturados diretamente do **Card Vault v1.15.0** no Android. Quer ver todas as 16 telas em tela cheia? [Explore a galeria interativa no Site Oficial](https://dasilvarick.github.io/card-vault/#telas).
+Prints reais capturados diretamente do **Card Vault** no Android. Quer ver todas as 16 telas em tela cheia? [Explore a galeria interativa no Site Oficial](https://dasilvarick.github.io/card-vault/#telas).
 
 <table>
   <tr>
@@ -107,7 +107,7 @@ Prints reais capturados diretamente do **Card Vault v1.15.0** no Android. Quer v
 <a id="videos-de-demonstracao"></a>
 ## Vídeos de Demonstração em Português
 
-Assista aos 5 vídeos curtos e diretos mostrando o **Card Vault v1.15.0** na prática:
+Assista aos 6 vídeos curtos e diretos mostrando o **Card Vault** na prática:
 
 | Capa | Vídeo | Duração | Assistir |
 | :---: | :--- | :---: | :---: |
@@ -116,6 +116,7 @@ Assista aos 5 vídeos curtos e diretos mostrando o **Card Vault v1.15.0** na pr�
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-dex-temas.jpg" width="130" alt="Capa do vídeo Sets, Dex em Português e Temas de Conquista" /></a> | **Novo Álbum de Sets, Dex em Português e 10 Temas de Conquista**<br />Acompanhe suas coleções, evoluções sem arrastar pro lado e temas destravados por região. | `47s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-sets-dex-temas.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-negociacao.jpg" width="130" alt="Capa do vídeo Cotações em Reais, Fotos Reais, Estado e WhatsApp" /></a> | **Cotações em Reais, Fotos Reais, Estado (M–D) e WhatsApp**<br />Avalie cartas do estado impecável (M) até danificada (D) e envie propostas prontas no WhatsApp. | `48s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-negociacao-precos.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-scanner.jpg" width="130" alt="Capa do vídeo Câmera Inteligente, Busca Rápida e Buscar Imagem" /></a> | **Câmera Inteligente (3 Modos), Busca Rápida e Buscar Imagem**<br />Identifique cartas em 9 idiomas e cartas japonesas antigas ou encontre pelo nome e número. | `49s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-scanner-busca-rapida.mp4) |
+| <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-pro-teste.jpg" width="130" alt="Capa do vídeo Como Ativar o Pro no Teste Fechado" /></a> | **Como Ativar o Pro no Teste Fechado (Período Temporário • Oportunidade Única)**<br />Passo a passo rápido para participantes do teste fechado ativarem o Pro Vitalício gratuitamente. | `43s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-ativar-pro-teste-fechado.mp4) |
 
 ---
 
