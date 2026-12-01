@@ -3,576 +3,1272 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a1214" />
+    <meta name="theme-color" content="#060e10" />
     <meta
       name="description"
-      content="Card Vault para Android — Organize seu acervo offline-first, escaneie em 9 idiomas (incluindo JP vintage), explore a Dex de Colecionador 100% PT-BR com 10 temas de conquista por região (Pro) e negocie no WhatsApp."
+      content="Card Vault para Android: organize suas cartas colecionáveis, acompanhe o valor em Reais, monte álbuns de Sets, escaneie pela câmera e negocie direto no WhatsApp. Funciona sem internet."
     />
-    <meta property="og:title" content="Card Vault — Acervo, Dex &amp; Negociação de Cartas TCG" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dasilvarick.github.io/card-vault/" />
+    <meta
+      property="og:title"
+      content="Card Vault — Sua coleção de cartas organizada, valorizada e pronta para negociar"
+    />
     <meta
       property="og:description"
-      content="Aplicativo Android 100% offline-first com Scanner IA (9 idiomas + JP vintage), Busca Rápida, Dex de Colecionador 100% PT-BR com 10 temas de conquista (Pro) e carrinho de negociação. Comece grátis ou Pro Vitalício R$ 20,00."
+      content="Controle seus Sets, acompanhe cotações em Reais, guarde fotos frente e verso e envie propostas prontas no WhatsApp direto pelo celular Android."
     />
     <meta property="og:image" content="https://dasilvarick.github.io/card-vault/banner.png" />
-    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Card Vault — Sua coleção de cartas no bolso"
+    />
+    <meta
+      name="twitter:description"
+      content="Funciona sem internet, Novo Álbum de Sets para Grátis e Pro, Câmera Inteligente em 3 modos e Pro Vitalício por R$ 20 pagamento único."
+    />
+    <meta name="twitter:image" content="https://dasilvarick.github.io/card-vault/banner.png" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
-    <title>Card Vault — Acervo, Dex &amp; Negociação de Cartas TCG (Android)</title>
+    <script src="./app.js" defer></script>
+    <title>Card Vault — Sua coleção de cartas organizada e valorizada</title>
   </head>
   <body>
+    <div class="top-accent-bar" aria-hidden="true"></div>
+
     <header class="site-header">
       <div class="container nav-inner">
         <a href="./index.html" class="brand-link" id="nav-brand">
-          <img src="./icon.svg" alt="Ícone do Card Vault" class="brand-mark" />
+          <img src="./icon.svg" alt="Emblema do Card Vault" class="brand-mark" width="36" height="36" />
           <span>Card Vault</span>
+          <span class="brand-badge">v1.15.0</span>
         </a>
         <nav class="nav-links" aria-label="Navegação principal">
-          <a href="#videos" class="nav-link" id="nav-videos">Vídeos</a>
-          <a href="#recursos" class="nav-link hide-xs" id="nav-features">Recursos</a>
-          <a href="#como-funciona" class="nav-link hide-xs" id="nav-workflow">Como funciona</a>
-          <a href="./privacy.html" class="nav-link" id="nav-privacy">Privacidade</a>
-          <a href="./terms.html" class="nav-link" id="nav-terms">Termos</a>
+          <a href="#recursos" class="nav-link">Recursos</a>
+          <a href="#telas" class="nav-link">Telas</a>
+          <a href="#temas" class="nav-link">Temas</a>
+          <a href="#videos" class="nav-link">Vídeos</a>
+          <a href="#planos" class="nav-link">Grátis vs Pro</a>
+          <a href="#perguntas" class="nav-link">Dúvidas</a>
+          <a href="./privacy.html" class="nav-link">Privacidade</a>
+          <a href="./terms.html" class="nav-link">Termos</a>
+          <a href="#videos" class="nav-cta">Ver Trailer</a>
         </nav>
       </div>
     </header>
 
     <main>
-      <section class="hero">
+      <!-- ================================================================
+           HERO SECTION — Real v1.15.0 Interactive Phone Showcase
+           ================================================================ -->
+      <section class="hero" id="topo">
         <div class="container hero-grid">
-          <div>
-            <span class="eyebrow">ANDROID • OFFLINE-FIRST • COLEÇÃO, DEX &amp; CONQUISTAS</span>
-            <h1>Organize, avalie e negocie seu acervo de cartas.</h1>
+          <div class="hero-copy">
+            <span class="eyebrow">ANDROID • FUNCIONA SEM INTERNET • VERSÃO 1.15.0</span>
+            <h1>
+              Sua coleção de cartas
+              <span class="gradient-text">organizada, valorizada e pronta para negociar.</span>
+            </h1>
             <p class="hero-lead">
-              O Card Vault coloca sua coleção inteira no bolso sem exigir cadastro ou servidores
-              externos. Scanner inteligente em 9 idiomas (incluindo JP vintage), Busca Rápida,
-              Dex de Colecionador 100% em PT-BR com 10 temas de conquista por região (Pro) e
-              carrinho de negociação pronto para o WhatsApp.
+              Veja o valor total das suas cartas em Reais, monte álbuns de Sets, escaneie pela
+              câmera em segundos e feche trocas ou vendas direto pelo WhatsApp — tudo salvo no seu
+              celular, sem cadastro e sem mensalidade.
             </p>
 
-            <div class="cta-row">
-              <a href="#videos" class="btn btn-primary" id="hero-video-btn">
-                ▶ Assistir apresentação narrada
+            <div class="hero-actions">
+              <a href="#videos" class="btn btn-gold">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+                Assistir ao Trailer
               </a>
-              <a href="#recursos" class="btn btn-secondary" id="hero-explore-btn">
-                Conhecer recursos
+              <a href="#telas" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="5" y="2" width="14" height="20" rx="3" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+                Explorar 16 Telas Reais
               </a>
             </div>
 
-            <div class="trust-strip" aria-label="Destaques do aplicativo">
-              <div class="trust-stat">
-                <strong>100% Local</strong>
-                <span>Dados salvos só no aparelho</span>
+            <div class="hero-trust-grid">
+              <div class="trust-pill">
+                <strong>Sem internet</strong>
+                <span>Tudo salvo no seu celular, sem conta ou senha</span>
               </div>
-              <div class="trust-stat">
-                <strong>Até 10 Cartas Grátis</strong>
-                <span>2 perfis e recursos essenciais</span>
+              <div class="trust-pill">
+                <strong>Grátis + Sets</strong>
+                <span>Até <span class="mono">10</span> cartas e Novo Álbum de Sets inclusos</span>
               </div>
-              <div class="trust-stat">
-                <strong>Pro R$ 20</strong>
-                <span>Vitalício + Dex + Conquistas</span>
+              <div class="trust-pill">
+                <strong class="gold">Pro <span class="mono">R$ 20</span></strong>
+                <span>Pagamento único vitalício, sem mensalidade</span>
               </div>
             </div>
           </div>
 
-          <div class="phone-stage" aria-label="Demonstração interativa do Card Vault">
+          <div class="hero-stage">
+            <div class="hero-phone-glow" aria-hidden="true"></div>
             <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="phone-topbar">
-                  <div class="phone-app-title">
-                    <img src="./icon.svg" alt="" />
-                    <span>Card Vault</span>
-                  </div>
-                  <span class="phone-version">v1.14.0</span>
-                </div>
-
-                <div class="demo-tabs" role="tablist" aria-label="Modo de visualização">
-                  <button
-                    type="button"
-                    class="demo-tab"
-                    id="tab-negotiation"
-                    role="tab"
-                    aria-selected="true"
-                    aria-controls="panel-negotiation"
-                  >
-                    Negociação
-                  </button>
-                  <button
-                    type="button"
-                    class="demo-tab"
-                    id="tab-vault"
-                    role="tab"
-                    aria-selected="false"
-                    aria-controls="panel-vault"
-                  >
-                    Meu Acervo
-                  </button>
-                </div>
-
-                <div id="panel-negotiation" class="demo-panel active" role="tabpanel">
-                  <div class="demo-metric">
-                    <div class="demo-metric-label" id="demo-neg-label">
-                      Total negociado (−30% da ref.)
-                    </div>
-                    <div class="demo-metric-value" id="demo-neg-total">R$ 539,00</div>
-                    <div class="demo-metric-sub" id="demo-neg-base">
-                      Base ref.: R$ 770,00 • Desconto: −R$ 231,00
-                    </div>
-                  </div>
-
-                  <div class="demo-slider-box">
-                    <div class="demo-slider-head">
-                      <span>Desconto flexível</span>
-                      <strong id="demo-discount-readout">−30%</strong>
-                    </div>
-                    <input
-                      type="range"
-                      id="demo-discount-slider"
-                      class="demo-slider"
-                      min="0"
-                      max="50"
-                      step="5"
-                      value="30"
-                      aria-label="Porcentagem de desconto na simulação"
-                    />
-                    <div class="demo-presets">
-                      <button type="button" class="demo-preset" data-pct="0">0%</button>
-                      <button type="button" class="demo-preset" data-pct="15">−15%</button>
-                      <button type="button" class="demo-preset" data-pct="25">−25%</button>
-                      <button type="button" class="demo-preset active" data-pct="30">−30%</button>
-                    </div>
-                  </div>
-
-                  <div class="demo-list">
-                    <div class="demo-row">
-                      <div>
-                        <div class="demo-row-name">Dragão Solar Holo #006/105</div>
-                        <div class="demo-row-meta">Série Clássica • EN • SP</div>
-                      </div>
-                      <div class="demo-row-price" data-base="490">R$ 343,00</div>
-                    </div>
-                    <div class="demo-row">
-                      <div>
-                        <div class="demo-row-name">Guardião Astral #001/075</div>
-                        <div class="demo-row-meta">Edição Especial • EN • NM</div>
-                      </div>
-                      <div class="demo-row-price" data-base="280">R$ 196,00</div>
-                    </div>
-                  </div>
-                </div>
-
-                <div id="panel-vault" class="demo-panel" role="tabpanel">
-                  <div class="demo-metric">
-                    <div class="demo-metric-label">Patrimônio • Coleção Principal</div>
-                    <div class="demo-metric-value">R$ 4.820,00</div>
-                    <div class="demo-metric-sub">128 cartas • 14 disponíveis p/ venda</div>
-                  </div>
-
-                  <div class="demo-list">
-                    <div class="demo-row">
-                      <div>
-                        <div class="demo-row-name">Dragão Solar Holo</div>
-                        <div class="demo-row-meta">Fotos frente/verso • Vintage</div>
-                      </div>
-                      <div class="demo-row-price">R$ 490,00</div>
-                    </div>
-                    <div class="demo-row">
-                      <div>
-                        <div class="demo-row-name">Lâmina Esmeralda Full Art</div>
-                        <div class="demo-row-meta">NM • 1x • Pasta da Coleção</div>
-                      </div>
-                      <div class="demo-row-price">R$ 310,00</div>
-                    </div>
-                    <div class="demo-row">
-                      <div>
-                        <div class="demo-row-name">Fênix Dourada 1ª Ed.</div>
-                        <div class="demo-row-meta">1st Ed. • Fotos reais</div>
-                      </div>
-                      <div class="demo-row-price">R$ 245,00</div>
-                    </div>
-                  </div>
-                </div>
+              <div class="phone-bezel">
+                <img
+                  id="hero-phone-img"
+                  src="./screenshots/01-inicio-painel.png"
+                  alt="Painel Início do Card Vault mostrando valor total em Reais e Top 5 cartas mais valiosas"
+                  width="860"
+                  height="1800"
+                />
               </div>
+            </div>
+
+            <div id="hero-phone-caption" class="hero-caption-pill" aria-live="polite">
+              <strong>Painel Início</strong> — Valor total em Reais, potencial de venda e Top 5 cartas.
+            </div>
+
+            <div class="hero-tabs" role="tablist" aria-label="Escolher tela real do aplicativo">
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="true"
+                tabindex="0"
+                data-hero-tab
+                data-screen="./screenshots/01-inicio-painel.png"
+                data-title="Painel Início"
+                data-desc="Valor total em Reais, potencial de venda e Top 5 cartas."
+                data-alt="Painel Início do Card Vault mostrando valor total em Reais e Top 5 cartas mais valiosas"
+              >
+                Início
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/04-sets-album-grade.png"
+                data-title="Álbum de Sets"
+                data-desc="Veja as cartas que você já tem em destaque e as que faltam."
+                data-alt="Álbum visual de Sets mostrando cartas que você já tem e cartas que faltam"
+              >
+                Sets
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/05-scanner-camera-3modos.png"
+                data-title="Câmera Inteligente"
+                data-desc="3 modos: adicionar na coleção, consultar se já tem ou negociar."
+                data-alt="Câmera Inteligente do Card Vault com os 3 modos na tela"
+              >
+                Câmera
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/10-dex-grade-ptbr.png"
+                data-title="Dex em Português"
+                data-desc="1.025 espécies por região com conquistas de temas exclusivos."
+                data-alt="Dex de Colecionador 100 por cento em Português organizada por região"
+              >
+                Dex em Português
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/13-carrinho-negociacao.png"
+                data-title="Carrinho no WhatsApp"
+                data-desc="Aplique desconto e envie a proposta pronta em 1 toque."
+                data-alt="Carrinho de Negociação com desconto e envio pronto no WhatsApp"
+              >
+                WhatsApp
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/15-tema-claro.png"
+                data-title="Tema Claro"
+                data-desc="Visual leve e nítido entre os 10 temas livres claros e escuros."
+                data-alt="Tema Claro do Card Vault aplicado em todo o painel inicial"
+              >
+                Tema Claro
+              </button>
+              <button
+                type="button"
+                class="hero-tab"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+                data-hero-tab
+                data-screen="./screenshots/16-tema-conquista-kanto.png"
+                data-title="Tema Conquista"
+                data-desc="Planalto Carmesim desbloqueado para sempre ao fechar a região."
+                data-alt="Tema de Conquista Planalto Carmesim aplicado em todo o aplicativo"
+              >
+                Tema Conquista
+              </button>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="videos">
+      <!-- ================================================================
+           FEATURE DEEP-DIVE — All 9 Core v1.15.0 Features in Plain PT-BR
+           ================================================================ -->
+      <section class="section section-alt" id="recursos">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">APRESENTAÇÃO NARRADA &amp; TUTORIAIS</span>
-            <h2>Veja todas as funções do Card Vault na prática.</h2>
-            <p>
-              Assista à apresentação completa narrada em português ou escolha um dos tutoriais
-              rápidos abaixo para dominar cada recurso em menos de 30 segundos.
+            <span class="eyebrow">FEITO PARA COLECIONADORES</span>
+            <h2>Tudo o que você precisa para cuidar da sua coleção em um só lugar</h2>
+            <p class="section-lead">
+              Simples de usar no primeiro minuto, completo para quem coleciona há anos. Explore os
+              9 recursos principais da versão 1.15.0.
             </p>
           </div>
 
-          <div class="video-showcase">
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 17l6-6 4 4 8-8" />
+                    <path d="M17 7h4v4" />
+                  </svg>
+                </div>
+                <span class="feature-tag">Início</span>
+              </div>
+              <h3>Valor da coleção em Reais e Top 5</h3>
+              <p>
+                Abra o aplicativo e veja na hora quanto vale toda a sua coleção em Reais, qual o
+                seu potencial de venda e o ranking das suas 5 cartas mais valiosas.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z" />
+                  </svg>
+                </div>
+                <span class="feature-tag">Acervo</span>
+              </div>
+              <h3>Acervo limpo e pastas automáticas</h3>
+              <p>
+                Encontre qualquer carta com busca e filtros rápidos, organize tudo em pastas
+                automáticas por coleção e aproveite o novo cabeçalho limpo da versão 1.15.0.
+              </p>
+            </article>
+
+            <article class="feature-card accent-gold">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="9" rx="1.5" />
+                    <rect x="3" y="15" width="7" height="6" rx="1.5" />
+                    <rect x="14" y="15" width="7" height="6" rx="1.5" />
+                  </svg>
+                </div>
+                <span class="feature-tag gold">Novo • Grátis e Pro</span>
+              </div>
+              <h3>Novo Álbum visual de Sets</h3>
+              <p>
+                Disponível no Grátis e no Pro: acompanhe a barra de progresso de cada coleção
+                iniciada e veja no álbum quais cartas você já tem e quais ainda faltam.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 8V6a2 2 0 0 1 2-2h2" />
+                    <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+                    <path d="M20 16v2a2 2 0 0 1-2 2h-2" />
+                    <path d="M8 20H6a2 2 0 0 1-2-2v-2" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </div>
+                <span class="feature-tag">Câmera &amp; Busca</span>
+              </div>
+              <h3>Câmera Inteligente, Busca Rápida e Buscar Imagem</h3>
+              <p>
+                3 modos na câmera (Coleção, Consultar se já tem e Negociação) em 9 idiomas e cartas
+                japonesas antigas, além da <strong>Busca Rápida</strong> por nome ou número e do
+                botão <strong>Buscar imagem</strong> (catálogo, foto real/galeria ou Google Imagens).
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="3" width="16" height="18" rx="2" />
+                    <circle cx="9.5" cy="9.5" r="1.5" />
+                    <path d="M20 15l-5-5-7 7" />
+                  </svg>
+                </div>
+                <span class="feature-tag">Fotos Reais</span>
+              </div>
+              <h3>Fotos frente e verso na moldura exata</h3>
+              <p>
+                Fotografe a frente e o verso da sua carta física dentro da moldura no formato exato
+                da carta e escolha usar sua foto real como capa no acervo.
+              </p>
+            </article>
+
+            <article class="feature-card accent-gold">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M14.8 9.2A3 3 0 0 0 12 7.5c-1.7 0-3 1-3 2.2s1.3 2 3 2.3 3 1 3 2.3-1.3 2.2-3 2.2a3 3 0 0 1-2.8-1.7" />
+                    <line x1="12" y1="6" x2="12" y2="18" />
+                  </svg>
+                </div>
+                <span class="feature-tag gold">Preços</span>
+              </div>
+              <h3>Cotações em Reais, graduadas e 6 sites</h3>
+              <p>
+                Acompanhe cotações automáticas em Reais, registre cartas graduadas (<strong>PSA,
+                BGS, CGC, MGS (Manafix)</strong> e certificadoras brasileiras) e abra 6 sites de
+                pesquisa de preço em 1 toque.
+              </p>
+            </article>
+
+            <article class="feature-card accent-violet">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.5l-5.2 2.7 1-5.9-4.3-4.1 5.9-.9L12 3z" />
+                  </svg>
+                </div>
+                <span class="feature-tag violet">Exclusivo Pro</span>
+              </div>
+              <h3>Dex 100% em Português e 10 temas de conquista</h3>
+              <p>
+                Acompanhe <span class="mono">1.025</span> espécies com fichas completas e evoluções
+                visíveis sem arrastar pro lado. Complete <span class="mono">100%</span> de cada
+                região para destravar para sempre 10 temas exclusivos de conquista.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 6h15l-1.5 9h-12z" />
+                    <path d="M6 6L5 3H2" />
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                  </svg>
+                </div>
+                <span class="feature-tag">Negociação</span>
+              </div>
+              <h3>Calculadora de estado (M até D) e WhatsApp</h3>
+              <p>
+                Calcule o preço justo do estado impecável (M) até danificada (D), monte o
+                <strong>Carrinho de Negociação</strong> com desconto e envie a proposta pronta no
+                WhatsApp.
+              </p>
+            </article>
+
+            <article class="feature-card accent-gold">
+              <div class="feature-top">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </div>
+                <span class="feature-tag gold">Privacidade &amp; Estilo</span>
+              </div>
+              <h3>10 temas livres, vários perfis e sem mensalidade</h3>
+              <p>
+                Alternância instantânea entre 10 temas claros e escuros, vários perfis separados
+                (coleção pessoal, pasta de trocas), privacidade total no celular e Pro Vitalício
+                por <span class="mono">R$ 20,00</span> pagamento único.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           COMPLETE 16-SCREEN REAL APP GALLERY + INTERACTIVE LIGHTBOX
+           ================================================================ -->
+      <section class="section" id="telas">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">PRINTS REAIS DA VERSÃO 1.15.0</span>
+            <h2>Veja cada tela real do Card Vault de perto</h2>
+            <p class="section-lead">
+              Todas as 16 imagens abaixo foram capturadas diretamente do aplicativo atual. Filtre
+              por tema ou toque em qualquer tela para ampliar.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar telas do aplicativo por categoria">
+            <button type="button" class="filter-btn" data-gallery-filter="todas" aria-pressed="true">
+              Todas (16)
+            </button>
+            <button type="button" class="filter-btn" data-gallery-filter="colecao" aria-pressed="false">
+              Coleção &amp; Sets
+            </button>
+            <button type="button" class="filter-btn" data-gallery-filter="camera" aria-pressed="false">
+              Câmera &amp; Busca
+            </button>
+            <button type="button" class="filter-btn" data-gallery-filter="negociacao" aria-pressed="false">
+              Preços &amp; Negociação
+            </button>
+            <button type="button" class="filter-btn" data-gallery-filter="dex-temas" aria-pressed="false">
+              Dex &amp; Temas
+            </button>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="colecao"
+              data-full-src="./screenshots/01-inicio-painel.png"
+              data-title="Painel Início"
+              data-caption="Valor total da sua coleção em Reais, potencial de venda e ranking Top 5 cartas mais valiosas."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/01-inicio-painel.png" alt="Painel Início com valor total em Reais e Top 5" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Painel Início</span>
+                <span class="gallery-caption">Valor em Reais, potencial de venda e Top 5.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="colecao"
+              data-full-src="./screenshots/02-acervo-limpo.png"
+              data-title="Acervo Organizado"
+              data-caption="Novo cabeçalho limpo, busca instantânea, filtros rápidos e selos de cartas graduadas."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/02-acervo-limpo.png" alt="Tela Acervo organizado com novo cabeçalho limpo e filtros" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Acervo Organizado</span>
+                <span class="gallery-caption">Cabeçalho limpo, filtros e cartas graduadas.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="colecao"
+              data-full-src="./screenshots/03-sets-lista.png"
+              data-title="Novo Recurso Sets"
+              data-caption="Acompanhe cada coleção iniciada com barra de progresso e valor em Reais — no Grátis e no Pro."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/03-sets-lista.png" alt="Lista de Sets da coleção com barras de progresso" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Novo Recurso Sets</span>
+                <span class="gallery-caption">Progresso de cada coleção no Grátis e no Pro.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="colecao"
+              data-full-src="./screenshots/04-sets-album-grade.png"
+              data-title="Álbum Visual do Set"
+              data-caption="Veja em cores as cartas que você já tem e em destaque suave as cartas que ainda faltam."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/04-sets-album-grade.png" alt="Álbum visual de Set destacando cartas obtidas e cartas faltantes" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Álbum Visual do Set</span>
+                <span class="gallery-caption">Cartas que você tem em destaque vs faltam.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="camera"
+              data-full-src="./screenshots/05-scanner-camera-3modos.png"
+              data-title="Câmera Inteligente (3 Modos)"
+              data-caption="Aponte a câmera para cadastrar na Coleção, Consultar se já tem ou adicionar na Negociação."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/05-scanner-camera-3modos.png" alt="Câmera Inteligente com os 3 modos Coleção, Consultar e Negociação" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Câmera (3 Modos)</span>
+                <span class="gallery-caption">Coleção, Consultar se já tem ou Negociação.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="camera"
+              data-full-src="./screenshots/06-scanner-busca-rapida.png"
+              data-title="Busca Rápida por Nome ou Número"
+              data-caption="Encontre qualquer carta em segundos digitando o nome ou número, sem precisar abrir a câmera."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/06-scanner-busca-rapida.png" alt="Tela de Busca Rápida por nome ou número da carta" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Busca Rápida</span>
+                <span class="gallery-caption">Pesquisa imediata por nome ou número da carta.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="camera"
+              data-full-src="./screenshots/07-fotos-frente-verso.png"
+              data-title="Fotos Reais Frente e Verso"
+              data-caption="Registre frente e verso na moldura exata da carta e use sua foto real como capa."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/07-fotos-frente-verso.png" alt="Visualizador de foto real frente e verso na moldura exata da carta" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Fotos Frente e Verso</span>
+                <span class="gallery-caption">Moldura exata e opção de foto real como capa.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="negociacao"
+              data-full-src="./screenshots/08-ficha-cotacoes-6sites.png"
+              data-title="Cotações e 6 Sites em 1 Toque"
+              data-caption="Valores em Reais, selo de carta graduada e atalhos para 6 sites de pesquisa de preço."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/08-ficha-cotacoes-6sites.png" alt="Ficha da carta com cotações em Reais, graduada e 6 sites de pesquisa" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Cotações &amp; 6 Sites</span>
+                <span class="gallery-caption">Preços em Reais, graduadas e 6 sites em 1 toque.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="camera"
+              data-full-src="./screenshots/09-ficha-buscar-imagem.png"
+              data-title="Botão Buscar Imagem"
+              data-caption="Escolha a imagem ideal pelo catálogo, tire foto na moldura, pegue da galeria ou abra o Google Imagens."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/09-ficha-buscar-imagem.png" alt="Tela Buscar Imagem da Carta com catálogo, câmera, galeria e Google Imagens" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Buscar Imagem</span>
+                <span class="gallery-caption">Catálogo, foto real, galeria ou Google Imagens.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="dex-temas"
+              data-full-src="./screenshots/10-dex-grade-ptbr.png"
+              data-title="Dex 100% em Português"
+              data-caption="1.025 espécies separadas por região com progresso visual e conquista de temas exclusivos."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/10-dex-grade-ptbr.png" alt="Grade da Dex de Colecionador 100 por cento em Português" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Dex em Português</span>
+                <span class="gallery-caption">1.025 espécies por região com conquistas.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="dex-temas"
+              data-full-src="./screenshots/11-dex-ficha-evolucoes.png"
+              data-title="Ficha e Evoluções Completas"
+              data-caption="Detalhes em Português e linha evolutiva completa na tela, sem arrastar pro lado."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/11-dex-ficha-evolucoes.png" alt="Ficha da Dex em Português com evoluções completas sem arrastar pro lado" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Evoluções na Tela</span>
+                <span class="gallery-caption">Ficha em Português sem arrastar pro lado.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="negociacao"
+              data-full-src="./screenshots/12-avaliacao-estado.png"
+              data-title="Calculadora por Estado (M até D)"
+              data-caption="Veja na hora a referência de valor do estado impecável (M) até danificada (D)."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/12-avaliacao-estado.png" alt="Calculadora de avaliação por estado físico de M até D" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Avaliação (M até D)</span>
+                <span class="gallery-caption">Valor justo conforme o estado físico da carta.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="negociacao"
+              data-full-src="./screenshots/13-carrinho-negociacao.png"
+              data-title="Carrinho de Negociação"
+              data-caption="Simule compras ou vendas com desconto e envie a proposta pronta direto no WhatsApp."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/13-carrinho-negociacao.png" alt="Carrinho de Negociação com desconto e botão de enviar no WhatsApp" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Carrinho WhatsApp</span>
+                <span class="gallery-caption">Desconto rápido e proposta pronta no WhatsApp.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="dex-temas"
+              data-full-src="./screenshots/14-temas-conquistas.png"
+              data-title="Temas de Conquista e Ícone Pro"
+              data-caption="Acompanhe os 10 temas de conquista por região e ative o ícone dourado Pro na tela inicial."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/14-temas-conquistas.png" alt="Tela de temas de conquista por região e seletor de ícone dourado Pro" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Conquistas &amp; Ícone</span>
+                <span class="gallery-caption">10 temas de conquista e ícone dourado Pro.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="dex-temas"
+              data-full-src="./screenshots/15-tema-claro.png"
+              data-title="Tema Claro"
+              data-caption="Visual claro de alta legibilidade, ideal para usar sob luz forte durante eventos e trocas."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/15-tema-claro.png" alt="Painel Início do Card Vault usando o Tema Claro" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Tema Claro</span>
+                <span class="gallery-caption">Um dos 10 temas livres claros e escuros.</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-card"
+              data-gallery-card
+              data-category="dex-temas"
+              data-full-src="./screenshots/16-tema-conquista-kanto.png"
+              data-title="Tema Conquista em Ação"
+              data-caption="Visual exclusivo Planalto Carmesim desbloqueado permanentemente ao fechar 100% da região."
+            >
+              <div class="gallery-shot-wrap">
+                <img src="./screenshots/16-tema-conquista-kanto.png" alt="Painel Início usando o tema de conquista Planalto Carmesim" loading="lazy" width="860" height="1800" />
+                <span class="gallery-zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                </span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-title">Tema Conquista</span>
+                <span class="gallery-caption">Planalto Carmesim aplicado em todo o app.</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           THEMES VISUAL SPOTLIGHT (Claro vs Escuro vs Conquista)
+           ================================================================ -->
+      <section class="section section-alt" id="temas">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-violet">PERSONALIZAÇÃO COMPLETA</span>
+            <h2>O visual do seu cofre muda com o seu estilo</h2>
+            <p class="section-lead">
+              Alterne quando quiser entre 10 temas livres (claros e escuros) e desbloqueie mais 10
+              temas exclusivos de conquista ao completar <span class="mono">100%</span> de cada
+              região na Dex.
+            </p>
+          </div>
+
+          <div class="themes-showcase">
+            <div class="theme-phone-card">
+              <div class="theme-phone-frame">
+                <img
+                  src="./screenshots/15-tema-claro.png"
+                  alt="Card Vault no Tema Claro"
+                  loading="lazy"
+                  width="860"
+                  height="1800"
+                />
+              </div>
+              <span class="theme-phone-label">Tema Livre</span>
+              <h3>Tema Claro</h3>
+              <p>Leitura leve e super nítida para consultar cartas em eventos e lojas bem iluminadas.</p>
+            </div>
+
+            <div class="theme-phone-card featured">
+              <div class="theme-phone-frame">
+                <img
+                  src="./screenshots/01-inicio-painel.png"
+                  alt="Card Vault no Tema Escuro"
+                  loading="lazy"
+                  width="860"
+                  height="1800"
+                />
+              </div>
+              <span class="theme-phone-label">Tema Livre</span>
+              <h3>Tema Escuro</h3>
+              <p>Contraste elegante que valoriza o brilho das cartas e economiza bateria no dia a dia.</p>
+            </div>
+
+            <div class="theme-phone-card conquista">
+              <div class="theme-phone-frame">
+                <img
+                  src="./screenshots/16-tema-conquista-kanto.png"
+                  alt="Card Vault no Tema de Conquista Planalto Carmesim"
+                  loading="lazy"
+                  width="860"
+                  height="1800"
+                />
+              </div>
+              <span class="theme-phone-label">Conquista Permanente</span>
+              <h3>Tema de Conquista</h3>
+              <p>Planalto Carmesim e mais 9 temas raros destravados para sempre ao completar cada região.</p>
+            </div>
+          </div>
+
+          <div class="themes-highlights">
+            <div class="theme-highlight-box">
+              <strong><span class="mono">10</span> Temas Livres</strong>
+              <span>Claridade ou modo escuro disponíveis tanto no Plano Grátis quanto no Pro.</span>
+            </div>
+            <div class="theme-highlight-box">
+              <strong><span class="mono">10</span> Temas de Conquista</strong>
+              <span>Recompensa permanente no Pro ao fechar cada região e a Dex completa.</span>
+            </div>
+            <div class="theme-highlight-box">
+              <strong>Ícone Dourado Pro</strong>
+              <span>Troque o ícone na tela inicial do Android pelo emblema dourado exclusivo.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           VIDEO SHOWCASE — Main 9:16 Player + 5 Francisca Playlist Cards
+           ================================================================ -->
+      <section class="section" id="videos">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-gold">VÍDEOS EM PORTUGUÊS</span>
+            <h2>Assista ao Card Vault funcionando na prática</h2>
+            <p class="section-lead">
+              5 vídeos curtos e diretos em Português mostrando cada tela real da versão 1.15.0 — do
+              trailer rápido ao tour completo.
+            </p>
+          </div>
+
+          <div class="video-showcase-grid">
             <div class="video-player-card">
-              <div class="video-frame">
+              <div class="video-phone-shell">
                 <video
                   id="featured-video"
                   controls
                   playsinline
                   preload="metadata"
-                  poster="./videos/poster-apresentacao.jpg"
+                  poster="./videos/poster-trailer.jpg"
                 >
-                  <source
-                    src="./videos/card-vault-apresentacao-completa-narrada.mp4"
-                    type="video/mp4"
-                  />
-                  Seu navegador não suporta reprodução de vídeo HTML5.
+                  <source src="./videos/card-vault-trailer-oficial.mp4" type="video/mp4" />
+                  Seu navegador não suporta a reprodução de vídeo diretamente nesta página.
                 </video>
               </div>
-              <div class="video-meta-bar">
-                <span class="video-meta-title" id="video-active-title">
-                  Apresentação Completa Narrada
-                </span>
+              <div class="video-active-meta">
+                <h3 id="video-active-title">Trailer Oficial do Card Vault</h3>
+                <p id="video-active-desc">
+                  Conheça em menos de 1 minuto como organizar sua coleção, acompanhar valores em
+                  Reais e negociar pelo WhatsApp.
+                </p>
                 <a
-                  id="video-download-btn"
-                  href="./videos/card-vault-apresentacao-completa-narrada.mp4"
+                  id="video-download-link"
+                  href="./videos/card-vault-trailer-oficial.mp4"
                   download
-                  class="video-download-link"
+                  class="btn btn-secondary video-download-btn"
                 >
-                  ⬇ Baixar MP4
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  Baixar vídeo
                 </a>
               </div>
             </div>
 
-            <div class="video-playlist" role="list" aria-label="Lista de vídeos do Card Vault">
+            <div class="video-playlist" aria-label="Lista de vídeos de demonstração">
               <button
                 type="button"
-                class="video-item active"
-                data-src="./videos/card-vault-apresentacao-completa-narrada.mp4"
-                data-poster="./videos/poster-apresentacao.jpg"
-                data-title="Apresentação Completa Narrada (v1.14)"
+                class="video-item"
+                aria-pressed="true"
+                data-video="./videos/card-vault-trailer-oficial.mp4"
+                data-src="./videos/card-vault-trailer-oficial.mp4"
+                data-poster="./videos/poster-trailer.jpg"
+                data-title="Trailer Oficial do Card Vault"
+                data-desc="Conheça em menos de 1 minuto como organizar sua coleção, acompanhar valores em Reais e negociar pelo WhatsApp."
               >
-                <div class="video-item-top">
-                  <span class="video-item-tag">★ Tour Completo v1.14 • Narrado PT-BR</span>
-                  <span class="video-item-dur" id="dur-apresentacao">3m23s</span>
+                <span class="video-index" aria-hidden="true">01</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Trailer Oficial do Card Vault</span>
+                    <span class="video-duration" id="dur-trailer">51s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    Visão rápida e empolgante dos melhores momentos do Card Vault 1.15.0.
+                  </p>
                 </div>
-                <h3>Apresentação Completa do Card Vault (v1.14)</h3>
-                <p>
-                  Tour completo narrado por todas as telas: Painel Patrimonial, Acervo, Scanner 3
-                  modos + Busca Rápida, JP Vintage, Fotos Frente/Verso, Graduadas (incl. MGS),
-                  <strong>Dex de Colecionador 100% PT-BR + Conquista de Temas (Pro)</strong>,
-                  Carrinho WhatsApp e planos.
-                </p>
               </button>
 
               <button
                 type="button"
                 class="video-item"
-                data-src="./videos/card-vault-dex-conquistas-temas.mp4"
-                data-poster="./videos/poster-dex-conquistas.jpg"
-                data-title="Destaque: Dex de Colecionador + Conquista de Temas"
+                aria-pressed="false"
+                data-video="./videos/card-vault-tour-completo.mp4"
+                data-src="./videos/card-vault-tour-completo.mp4"
+                data-poster="./videos/poster-tour.jpg"
+                data-title="Tour Completo por Todas as Telas"
+                data-desc="Passeio guiado por cada aba: Início, Acervo, Sets, Câmera, Fotos Reais, Dex em Português, Carrinho e Temas."
               >
-                <div class="video-item-top">
-                  <span class="video-item-tag">★ Novidade Pro • Dex &amp; Conquistas</span>
-                  <span class="video-item-dur" id="dur-dex-conquistas">1m23s</span>
+                <span class="video-index" aria-hidden="true">02</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Tour Completo por Todas as Telas</span>
+                    <span class="video-duration" id="dur-tour">1m 39s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    Conheça todas as telas e ferramentas do aplicativo do começo ao fim.
+                  </p>
                 </div>
-                <h3>Dex de Colecionador + Temas de Conquista por Região</h3>
-                <p>
-                  Veja como explorar as 1.025 espécies em Português do Brasil, ver a linha evolutiva
-                  completa sem rolagem, cruzar suas cartas e desbloquear permanentemente os 10 temas
-                  exclusivos ao completar 100% de cada região!
-                </p>
               </button>
 
               <button
                 type="button"
                 class="video-item"
-                data-src="./videos/card-vault-tutorial-precos-28s.mp4"
-                data-poster="./videos/poster-precos.jpg"
-                data-title="Tutorial: Preços, 6 Sites &amp; Buscar Imagem (v1.14)"
+                aria-pressed="false"
+                data-video="./videos/card-vault-sets-dex-temas.mp4"
+                data-src="./videos/card-vault-sets-dex-temas.mp4"
+                data-poster="./videos/poster-dex-temas.jpg"
+                data-title="Novo Álbum de Sets, Dex em Português e 10 Temas de Conquista"
+                data-desc="Veja o novo álbum de Sets para Grátis e Pro, a Dex com 1.025 espécies e os temas destravados ao completar cada região."
               >
-                <div class="video-item-top">
-                  <span class="video-item-tag">Tutorial 01 • Cotações &amp; Imagens</span>
-                  <span class="video-item-dur">54s</span>
+                <span class="video-index" aria-hidden="true">03</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Novo Álbum de Sets, Dex em Português e 10 Temas</span>
+                    <span class="video-duration" id="dur-dex-temas">47s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    Coleções completas, evoluções sem arrastar pro lado e temas de conquista.
+                  </p>
                 </div>
-                <h3>Carta sem preço, sem imagem ou valor incorreto?</h3>
-                <p>
-                  Veja em 3 passos como consultar os 6 sites de mercado, usar o novo botão
-                  <strong>Buscar imagem</strong> (catálogo EN/JP, foto real ou Google Imagens) e
-                  salvar o valor no campo <strong>Ajustado / Real (R$)</strong>.
-                </p>
               </button>
 
               <button
                 type="button"
                 class="video-item"
-                data-src="./videos/card-vault-tutorial-gemini-25s.mp4"
-                data-poster="./videos/poster-gemini.jpg"
-                data-title="Tutorial: Chave Gemini Grátis"
+                aria-pressed="false"
+                data-video="./videos/card-vault-negociacao-precos.mp4"
+                data-src="./videos/card-vault-negociacao-precos.mp4"
+                data-poster="./videos/poster-negociacao.jpg"
+                data-title="Cotações em Reais, Fotos Reais, Estado (M–D) e WhatsApp"
+                data-desc="Veja cotações em Reais, cartas graduadas, fotos frente e verso, calculadora de estado e envio da proposta pronta no WhatsApp."
               >
-                <div class="video-item-top">
-                  <span class="video-item-tag">Tutorial 02 • Scanner IA</span>
-                  <span class="video-item-dur">25s</span>
+                <span class="video-index" aria-hidden="true">04</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Cotações em Reais, Fotos Reais, Estado e WhatsApp</span>
+                    <span class="video-duration" id="dur-negociacao">48s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    Avalie cada carta com segurança e feche vendas ou trocas em segundos.
+                  </p>
                 </div>
-                <h3>Como configurar sua chave Gemini gratuita</h3>
-                <p>
-                  Passo a passo para gerar sua própria chave gratuita no Google AI Studio e ativar o
-                  reconhecimento por câmera em 9 idiomas direto no aparelho.
-                </p>
               </button>
 
               <button
                 type="button"
                 class="video-item"
-                data-src="./videos/card-vault-tutorial-pro-tester-22s.mp4"
-                data-poster="./videos/poster-pro.jpg"
-                data-title="Tutorial: Ativar Pro para Testadores"
+                aria-pressed="false"
+                data-video="./videos/card-vault-scanner-busca-rapida.mp4"
+                data-src="./videos/card-vault-scanner-busca-rapida.mp4"
+                data-poster="./videos/poster-scanner.jpg"
+                data-title="Câmera Inteligente (3 Modos), Busca Rápida e Buscar Imagem"
+                data-desc="Aprenda a cadastrar cartas em segundos usando os 3 modos da câmera, a Busca Rápida por nome ou número e o botão Buscar imagem."
               >
-                <div class="video-item-top">
-                  <span class="video-item-tag">Tutorial 03 • Teste Fechado</span>
-                  <span class="video-item-dur">22s</span>
+                <span class="video-index" aria-hidden="true">05</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Câmera Inteligente (3 Modos), Busca Rápida e Imagem</span>
+                    <span class="video-duration" id="dur-scanner">49s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    Identifique cartas em 9 idiomas e cartas japonesas antigas sem complicação.
+                  </p>
                 </div>
-                <h3>Como ativar o Pro Vitalício no Teste Fechado</h3>
-                <p>
-                  Guia rápido para testadores convidados desbloquearem cartas e perfis ilimitados,
-                  a Dex de Colecionador e o ícone dourado com cartão de teste do Google Play.
-                </p>
               </button>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="recursos">
+      <!-- ================================================================
+           GRÁTIS VS PRO VITALÍCIO
+           ================================================================ -->
+      <section class="section section-alt" id="planos">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">RECURSOS PRINCIPAIS</span>
-            <h2>Construído para quem coleciona e negocia de verdade.</h2>
-            <p>
-              Cada tela foi desenhada para uso rápido e simples no celular — em casa organizando
-              fichários ou na mesa fechando uma troca presencial.
+            <span class="eyebrow eyebrow-gold">TRANSPARÊNCIA TOTAL</span>
+            <h2>Comece grátis. Desbloqueie tudo para sempre por <span class="mono">R$ 20</span>.</h2>
+            <p class="section-lead">
+              Sem pegadinha e sem cobrança mensal. Experimente todos os recursos essenciais no Plano
+              Grátis e passe para o Pro Vitalício quando sua coleção crescer.
             </p>
           </div>
 
-          <div class="feature-grid">
-            <article class="feature-card">
-              <span class="feature-num">01</span>
-              <h3>Scanner 3 Modos, Busca Rápida &amp; Imagem</h3>
-              <p>
-                Alterne entre <strong>Coleção</strong>, <strong>Consultar</strong> e
-                <strong>Negociação</strong>. Reconhecimento IA em 9 idiomas (incluindo
-                <strong>JP vintage 1996–2001</strong>), <strong>Busca Rápida</strong> por nome ou
-                número (ex: <code>092/080</code>) e botão <strong>Buscar imagem</strong> na ficha da
-                carta — ideal para <code>ZH</code>, <code>KO</code> e promos exclusivas.
+          <div class="plans-grid">
+            <article class="plan-card">
+              <div class="plan-header">
+                <span class="plan-badge">Para começar agora</span>
+                <h3>Plano Grátis</h3>
+                <div class="plan-price-row">
+                  <span class="plan-price">R$ 0</span>
+                  <span class="plan-price-note">Sem cadastro • Sem prazo de teste</span>
+                </div>
+                <p class="plan-sub">
+                  Experimente a experiência completa do aplicativo na sua coleção inicial.
+                </p>
+              </div>
+
+              <ul class="plan-list">
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Até <strong><span class="mono">10</span> cartas</strong> e até <strong><span class="mono">2</span> perfis separados</strong></span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Novo Álbum de Sets incluso</strong> para acompanhar suas coleções</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Painel Início com valor em Reais, potencial de venda e Top 5</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Câmera Inteligente (3 modos), Busca Rápida e Buscar imagem</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Fotos reais frente e verso na moldura exata + usar foto como capa</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Cotações em Reais, cartas graduadas (PSA, BGS, CGC, MGS) e 6 sites em 1 toque</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Calculadora por estado (M até D) e Carrinho pronto para o WhatsApp</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><span class="mono">10</span> temas livres (claros e escuros) + cópia de segurança e planilha</span></li>
+              </ul>
+
+              <p class="plan-note-footer">
+                Funciona sem internet e mantém tudo guardado com privacidade no seu celular.
               </p>
             </article>
 
-            <article class="feature-card">
-              <span class="feature-num">02</span>
-              <h3>Dex 100% PT-BR &amp; Conquista de Temas (Pro)</h3>
-              <p>
-                Explore todas as <strong>1.025 espécies (Gen 1–9)</strong> em Português do Brasil,
-                com linha evolutiva completa sem rolagem, cruzamento automático de variantes e
-                <strong>10 temas exclusivos de conquista</strong> (9 regiões + Mestre Supremo)
-                desbloqueados para sempre ao atingir 100% da região!
-              </p>
-            </article>
+            <article class="plan-card plan-pro">
+              <div class="plan-header">
+                <span class="plan-badge">Pagamento único • Sem mensalidade</span>
+                <h3>Pro Vitalício</h3>
+                <div class="plan-price-row">
+                  <span class="plan-price">R$ 20,00</span>
+                  <span class="plan-price-note">Você paga uma única vez na Google Play</span>
+                </div>
+                <p class="plan-sub">
+                  Liberação definitiva na sua conta Google para coleções de qualquer tamanho.
+                </p>
+              </div>
 
-            <article class="feature-card">
-              <span class="feature-num">03</span>
-              <h3>Moldura Exata (63:88) &amp; Fotos Reais</h3>
-              <p>
-                Recorte automático na proporção exata da carta tanto no Scanner principal quanto ao
-                fotografar <strong>Frente e Verso reais</strong>. Compare com a arte oficial em 1
-                toque ou use sua própria foto real como capa no acervo.
-              </p>
-            </article>
+              <ul class="plan-list">
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Tudo do Plano Grátis</strong> (incluindo o Novo Álbum de Sets)</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Cartas ilimitadas</strong> e <strong>perfis separados ilimitados</strong></span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Dex de Colecionador 100% em Português</strong> com <span class="mono">1.025</span> espécies e evoluções completas sem arrastar pro lado</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong><span class="mono">10</span> temas exclusivos de conquista</strong> desbloqueados para sempre ao fechar <span class="mono">100%</span> de cada região</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Ícone Dourado Pro</strong> exclusivo na tela inicial do Android</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span>Exportar e restaurar cópia de segurança e planilha <strong>sem limite de cartas</strong></span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Restauração automática</strong> em novos celulares pela sua conta Google Play</span></li>
+              </ul>
 
-            <article class="feature-card">
-              <span class="feature-num">04</span>
-              <h3>Cotações EN/JP, Graduadas &amp; 6 Sites</h3>
-              <p>
-                Preços internacionais automáticos com câmbio atualizado (incluindo
-                <strong>cartas japonesas modernas e vintage</strong>) e estimativas por nota para
-                graduadas <strong>PSA, BGS, CGC, MANA e MGS</strong>. Atalhos prontos para
-                LigaPokémon, MYP Cards, Cardmarket, TCGplayer, PriceCharting e eBay Vendidos.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <span class="feature-num">05</span>
-              <h3>Carrinho de Negociação &amp; WhatsApp</h3>
-              <p>
-                Avalie cartas por condição física, misture cartas do seu acervo com cartas de
-                terceiros escaneadas na hora, aplique desconto flexível no lote, compartilhe a
-                proposta pronta no WhatsApp e salve compras no acervo em 1 toque.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <span class="feature-num">06</span>
-              <h3>20 Temas, Ícone Pro Dourado &amp; Backup</h3>
-              <p>
-                Personalize entre <strong>10 temas livres + 10 temas de conquista da Dex</strong>,
-                ative o <strong>ícone dourado exclusivo Pro</strong> na tela inicial do Android,
-                use pastas automáticas por coleção e faça backup completo (incluindo suas conquistas).
+              <p class="plan-note-footer">
+                Sem assinatura escondida. Compra processada com segurança pela Google Play Store.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section" id="como-funciona">
+      <!-- ================================================================
+           PERGUNTAS FREQUENTES (Native <details> Accordion)
+           ================================================================ -->
+      <section class="section" id="perguntas">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">FLUXO SIMPLES</span>
-            <h2>Da foto ao fechamento do negócio em segundos.</h2>
+            <span class="eyebrow">PERGUNTAS FREQUENTES</span>
+            <h2>Tire suas dúvidas em poucos segundos</h2>
+            <p class="section-lead">
+              Respostas diretas e sem complicação sobre funcionamento, privacidade, Sets e Pro
+              Vitalício.
+            </p>
           </div>
 
-          <div class="steps-grid">
-            <div class="step-item">
-              <span class="step-index">1</span>
-              <h3>Escaneie, consulte ou use a Busca Rápida</h3>
-              <p>
-                Use a Câmera IA com recorte justo na moldura, consulte se a carta já está no seu
-                acervo ou pesquise na <strong>Busca Rápida</strong> pelo nome ou número no rodapé.
-              </p>
-            </div>
-            <div class="step-item">
-              <span class="step-index">2</span>
-              <h3>Acompanhe na Dex e ajuste a cotação</h3>
-              <p>
-                Veja seu progresso na <strong>Dex de Colecionador (Pro)</strong>, fotografe frente e
-                verso no mesmo enquadramento e confira o preço nos 6 marketplaces em 1 toque.
-              </p>
-            </div>
-            <div class="step-item">
-              <span class="step-index">3</span>
-              <h3>Simule lotes e compartilhe no WhatsApp</h3>
-              <p>
-                Adicione cartas ao carrinho de negociação, defina a % de desconto da mesa e envie o
-                resumo pronto pelo compartilhamento nativo do Android.
-              </p>
-            </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">O Card Vault funciona sem internet?</summary>
+              <div class="faq-answer">
+                Sim! Toda a sua coleção, fotos reais frente e verso, álbuns de Sets, valores salvos
+                e carrinho de negociação ficam guardados no seu celular e abrem mesmo sem sinal de
+                internet. A internet só é usada quando você quiser atualizar cotações, buscar
+                imagens novas ou abrir links de pesquisa de preço.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Preciso criar conta ou fazer cadastro para usar?</summary>
+              <div class="faq-answer">
+                Não precisa criar conta, informar e-mail nem cadastrar senha. É só instalar e
+                começar a organizar suas cartas na hora. Suas fotos e dados não vão para nenhum
+                servidor externo.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">O novo Álbum de Sets funciona no Plano Grátis?</summary>
+              <div class="faq-answer">
+                Sim! O novo recurso <strong>Sets</strong> está liberado tanto no Plano Grátis quanto
+                no Pro Vitalício. Você acompanha a barra de progresso de cada coleção iniciada e vê
+                no álbum exatamente quais cartas já tem e quais ainda faltam.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Como funciona a Câmera Inteligente e a Busca Rápida?</summary>
+              <div class="faq-answer">
+                Você pode usar a <strong>Busca Rápida</strong> por nome ou número da carta na hora,
+                sem configurar nada. Se quiser identificar cartas apontando a câmera em 3 modos
+                (Coleção, Consultar se já tem ou Negociação), basta cadastrar sua chave pessoal
+                gratuita do Google Gemini em <em>Ajustes</em> — ela fica salva só no seu celular.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">O Pro Vitalício tem mensalidade ou cobrança recorrente?</summary>
+              <div class="faq-answer">
+                Nunca! O Card Vault Pro Vitalício custa <strong>R$ 20,00 em pagamento único</strong>
+                pela Google Play Store. Você paga uma vez e mantém cartas ilimitadas, perfis
+                ilimitados, Dex em Português, 10 temas de conquista e ícone dourado para sempre na
+                sua conta Google.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Se eu trocar de celular, perco o Pro ou minhas cartas?</summary>
+              <div class="faq-answer">
+                Sua licença Pro fica vinculada à sua conta Google Play e restaura automaticamente
+                em novos celulares. Para levar suas cartas e fotos, basta salvar uma
+                <strong>cópia de segurança</strong> nos Ajustes do aplicativo e importar no aparelho
+                novo em poucos segundos.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Posso organizar mais de uma coleção separada no mesmo celular?</summary>
+              <div class="faq-answer">
+                Sim! Você pode criar perfis separados — por exemplo, sua coleção principal, uma
+                pasta só de trocas e vendas, ou a coleção de familiares — cada perfil com seu
+                próprio valor total, Sets e estatísticas.
+              </div>
+            </details>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- ================================================================
+         ACCESSIBLE LIGHTBOX MODAL
+         ================================================================ -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      data-lightbox
+      hidden
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-topbar">
+          <span id="lightbox-counter" class="lightbox-counter mono">1 de 16</span>
+          <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Fechar">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <button type="button" id="lightbox-prev" class="lightbox-nav" aria-label="Tela anterior">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <div class="lightbox-image-frame">
+            <img id="lightbox-img" src="./screenshots/01-inicio-painel.png" alt="Visualização ampliada da tela do aplicativo" />
+          </div>
+
+          <button type="button" id="lightbox-next" class="lightbox-nav" aria-label="Próxima tela">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-info">
+          <h3 id="lightbox-title">Painel Início</h3>
+          <p id="lightbox-caption">Valor total em Reais, potencial de venda e Top 5 cartas mais valiosas.</p>
+        </div>
+      </div>
+    </div>
+
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
           <a href="./index.html" class="brand-link">
-            <img src="./icon.svg" alt="Card Vault" class="brand-mark" />
+            <img src="./icon.svg" alt="Card Vault" class="brand-mark" width="36" height="36" />
             <span>Card Vault</span>
           </a>
           <p>
-            Aplicativo Android independente (<code>com.dasilvarick.cardvault</code>). Marcas, nomes
-            e artes de jogos de cartas pertencem aos seus respectivos proprietários; sem afiliação,
-            patrocínio ou endosso oficial.
+            Aplicativo independente feito para colecionadores de cartas no Android. Sem afiliação,
+            patrocínio ou vínculo oficial com editoras ou detentoras de marcas de jogos de cartas.
           </p>
+          <span class="footer-package">Pacote Android: com.dasilvarick.cardvault</span>
         </div>
 
         <div class="footer-links">
+          <a href="#telas">Telas</a>
           <a href="#videos">Vídeos</a>
+          <a href="#planos">Grátis vs Pro</a>
           <a href="./privacy.html">Política de Privacidade</a>
           <a href="./terms.html">Termos de Uso</a>
-          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer"
-            >Suporte</a
-          >
+          <a href="https://github.com/dasilvarick/card-vault/issues" rel="noopener noreferrer">Suporte</a>
         </div>
       </div>
     </footer>
-
-    <script>
-      (function () {
-        const tabs = [
-          { btn: document.getElementById('tab-negotiation'), panel: document.getElementById('panel-negotiation') },
-          { btn: document.getElementById('tab-vault'), panel: document.getElementById('panel-vault') },
-        ];
-
-        tabs.forEach((entry) => {
-          entry.btn.addEventListener('click', () => {
-            tabs.forEach((t) => {
-              const active = t === entry;
-              t.btn.setAttribute('aria-selected', String(active));
-              t.panel.classList.toggle('active', active);
-            });
-          });
-        });
-
-        const slider = document.getElementById('demo-discount-slider');
-        const readout = document.getElementById('demo-discount-readout');
-        const label = document.getElementById('demo-neg-label');
-        const totalEl = document.getElementById('demo-neg-total');
-        const baseEl = document.getElementById('demo-neg-base');
-        const priceEls = Array.from(document.querySelectorAll('#panel-negotiation .demo-row-price'));
-        const presetBtns = Array.from(document.querySelectorAll('.demo-preset'));
-
-        const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
-
-        function renderDiscount(pct) {
-          const clean = Math.max(0, Math.min(50, Number(pct) || 0));
-          const mult = (100 - clean) / 100;
-          let sumBase = 0;
-
-          priceEls.forEach((el) => {
-            const base = Number(el.getAttribute('data-base')) || 0;
-            sumBase += base;
-            el.textContent = brl.format(base * mult);
-          });
-
-          const finalVal = sumBase * mult;
-          const savedVal = sumBase - finalVal;
-          readout.textContent = clean > 0 ? `−${clean}%` : '0%';
-          label.textContent =
-            clean > 0 ? `Total negociado (−${clean}% da ref.)` : 'Total negociado (valor cheio)';
-          totalEl.textContent = brl.format(finalVal);
-          baseEl.textContent =
-            clean > 0
-              ? `Base ref.: ${brl.format(sumBase)} • Desconto: −${brl.format(savedVal)}`
-              : `Base ref.: ${brl.format(sumBase)} • Sem desconto`;
-
-          slider.value = String(clean);
-          presetBtns.forEach((btn) => {
-            btn.classList.toggle('active', Number(btn.getAttribute('data-pct')) === clean);
-          });
-        }
-
-        slider.addEventListener('input', (e) => renderDiscount(e.target.value));
-        presetBtns.forEach((btn) => {
-          btn.addEventListener('click', () => renderDiscount(btn.getAttribute('data-pct')));
-        });
-
-        // Interactive Video Playlist Switcher
-        const videoEl = document.getElementById('featured-video');
-        const videoTitleEl = document.getElementById('video-active-title');
-        const videoDlEl = document.getElementById('video-download-btn');
-        const playlistBtns = Array.from(document.querySelectorAll('.video-item'));
-
-        playlistBtns.forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const src = btn.getAttribute('data-src');
-            const poster = btn.getAttribute('data-poster');
-            const title = btn.getAttribute('data-title');
-            if (!src || !videoEl) return;
-
-            playlistBtns.forEach((b) => b.classList.toggle('active', b === btn));
-            videoEl.pause();
-            if (poster) videoEl.setAttribute('poster', poster);
-            const sourceEl = videoEl.querySelector('source');
-            if (sourceEl) sourceEl.setAttribute('src', src);
-            videoEl.setAttribute('src', src);
-            videoEl.load();
-            void videoEl.play().catch(() => {});
-
-            if (videoTitleEl && title) videoTitleEl.textContent = title;
-            if (videoDlEl) videoDlEl.setAttribute('href', src);
-          });
-        });
-      })();
-    </script>
   </body>
 </html>
