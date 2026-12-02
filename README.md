@@ -15,6 +15,7 @@
   <a href="#veja-o-app-por-dentro"><img src="https://img.shields.io/badge/Ver%20Telas-12%20prints%20reais-0f2024?style=for-the-badge" alt="Ver Telas" /></a>
   <a href="#videos-de-demonstracao"><img src="https://img.shields.io/badge/Assistir%20V%C3%ADdeos-5%20em%20Portugu%C3%AAs-f59e0b?style=for-the-badge" alt="Assistir Vídeos" /></a>
   <a href="#gratis-vs-pro-vitalicio"><img src="https://img.shields.io/badge/Gr%C3%A1tis%20vs%20Pro-R%24%2020%20%C3%BAnico-8b5cf6?style=for-the-badge" alt="Grátis vs Pro" /></a>
+  <img src="https://img.shields.io/badge/iOS-Previsto%20para%202027-334155?style=for-the-badge" alt="iOS Previsto para 2027" />
 </p>
 
 <p align="center">
