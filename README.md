@@ -1,10 +1,10 @@
 <p align="center">
   <a href="https://dasilvarick.github.io/card-vault/">
-    <img src="./banner.png" alt="Card Vault — Sua coleção de cartas organizada e valorizada" width="100%" />
+    <img src="./banner.png" alt="CardVault BR — Sua coleção de cartas organizada e valorizada" width="100%" />
   </a>
 </p>
 
-<h1 align="center">Card Vault — Sua coleção de cartas no bolso</h1>
+<h1 align="center">CardVault BR — Sua coleção de cartas no bolso</h1>
 
 <p align="center">
   <strong>Organize suas cartas colecionáveis, acompanhe o valor em Reais, monte álbuns de Sets e feche negociações direto no WhatsApp — tudo salvo no seu celular Android, sem cadastro e funcionando sem internet.</strong>
@@ -32,7 +32,7 @@
 <a id="veja-o-app-por-dentro"></a>
 ## Veja o App por Dentro
 
-Prints reais capturados diretamente do **Card Vault** no Android. Quer ver todas as 16 telas em tela cheia? [Explore a galeria interativa no Site Oficial](https://dasilvarick.github.io/card-vault/#telas).
+Prints reais capturados diretamente do **CardVault BR** no Android. Quer ver todas as 16 telas em tela cheia? [Explore a galeria interativa no Site Oficial](https://dasilvarick.github.io/card-vault/#telas).
 
 <table>
   <tr>
@@ -108,11 +108,11 @@ Prints reais capturados diretamente do **Card Vault** no Android. Quer ver todas
 <a id="videos-de-demonstracao"></a>
 ## Vídeos de Demonstração em Português
 
-Assista aos 6 vídeos curtos e diretos mostrando o **Card Vault** na prática:
+Assista aos 6 vídeos curtos e diretos mostrando o **CardVault BR** na prática:
 
 | Capa | Vídeo | Duração | Assistir |
 | :---: | :--- | :---: | :---: |
-| <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-trailer.jpg" width="130" alt="Capa do Trailer Oficial do Card Vault" /></a> | **Trailer Oficial do Card Vault**<br />Conheça em menos de 1 minuto como organizar, valorizar e negociar suas cartas pelo celular. | `51s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-trailer-oficial.mp4) |
+| <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-trailer.jpg" width="130" alt="Capa do Trailer Oficial do CardVault BR" /></a> | **Trailer Oficial do CardVault BR**<br />Conheça em menos de 1 minuto como organizar, valorizar e negociar suas cartas pelo celular. | `51s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-trailer-oficial.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-tour.jpg" width="130" alt="Capa do Tour Completo por Todas as Telas" /></a> | **Tour Completo por Todas as Telas**<br />Passeio guiado por cada aba: Início, Acervo, Sets, Câmera, Fotos, Dex, Negociação e Temas. | `1m 39s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-tour-completo.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-dex-temas.jpg" width="130" alt="Capa do vídeo Sets, Dex em Português e Temas de Conquista" /></a> | **Novo Álbum de Sets, Dex em Português e 10 Temas de Conquista**<br />Acompanhe suas coleções, evoluções sem arrastar pro lado e temas destravados por região. | `47s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-sets-dex-temas.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-negociacao.jpg" width="130" alt="Capa do vídeo Cotações em Reais, Fotos Reais, Estado e WhatsApp" /></a> | **Cotações em Reais, Fotos Reais, Estado (M–D) e WhatsApp**<br />Avalie cartas do estado impecável (M) até danificada (D) e envie propostas prontas no WhatsApp. | `48s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-negociacao-precos.mp4) |
@@ -122,7 +122,7 @@ Assista aos 6 vídeos curtos e diretos mostrando o **Card Vault** na prática:
 ---
 
 <a id="tudo-o-que-o-card-vault-faz-pela-sua-colecao"></a>
-## Tudo o que o Card Vault faz pela sua coleção
+## Tudo o que o CardVault BR faz pela sua coleção
 
 1. **Painel Início claro e direto:** veja na hora o valor total da sua coleção em Reais, o seu potencial de venda e o ranking das **Top 5 cartas mais valiosas**.
 2. **Acervo organizado com cabeçalho limpo:** busca instantânea, filtros rápidos, selos de cartas graduadas e pastas automáticas por coleção.
@@ -170,4 +170,4 @@ Comece grátis sem prazo de teste e desbloqueie o **Pro Vitalício** pagando **R
 - **Termos de Uso:** [https://dasilvarick.github.io/card-vault/terms.html](https://dasilvarick.github.io/card-vault/terms.html)
 - **Suporte:** [Página de Suporte](https://github.com/dasilvarick/card-vault/issues)
 
-> **Aviso legal:** O **Card Vault** (`com.dasilvarick.cardvault`) é um aplicativo independente criado para ajudar colecionadores a organizar suas cartas colecionáveis no Android. Marcas, nomes, logotipos e artes de jogos de cartas pertencem exclusivamente aos seus respectivos proprietários. Este aplicativo não possui afiliação, patrocínio ou endosso oficial de nenhuma editora ou detentora de marcas de jogos de cartas.
+> **Aviso legal:** O **CardVault BR** (`com.dasilvarick.cardvault`) é um aplicativo independente criado para ajudar colecionadores a organizar suas cartas colecionáveis no Android. Marcas, nomes, logotipos e artes de jogos de cartas pertencem exclusivamente aos seus respectivos proprietários. Este aplicativo não possui afiliação, patrocínio ou endosso oficial de nenhuma editora ou detentora de marcas de jogos de cartas.
