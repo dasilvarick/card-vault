@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://dasilvarick.github.io/card-vault/"><img src="https://img.shields.io/badge/Site%20Oficial-Abrir%20agora-10b981?style=for-the-badge" alt="Site Oficial" /></a>
   <a href="#veja-o-app-por-dentro"><img src="https://img.shields.io/badge/Ver%20Telas-12%20prints%20reais-0f2024?style=for-the-badge" alt="Ver Telas" /></a>
-  <a href="#videos-de-demonstracao"><img src="https://img.shields.io/badge/Assistir%20V%C3%ADdeos-5%20em%20Portugu%C3%AAs-f59e0b?style=for-the-badge" alt="Assistir Vídeos" /></a>
+  <a href="#videos-de-demonstracao"><img src="https://img.shields.io/badge/Assistir%20V%C3%ADdeos-7%20em%20Portugu%C3%AAs-f59e0b?style=for-the-badge" alt="Assistir Vídeos" /></a>
   <a href="#gratis-vs-pro-vitalicio"><img src="https://img.shields.io/badge/Gr%C3%A1tis%20vs%20Pro-R%24%2020%20%C3%BAnico-8b5cf6?style=for-the-badge" alt="Grátis vs Pro" /></a>
   <img src="https://img.shields.io/badge/iOS-Previsto%20para%202027-334155?style=for-the-badge" alt="iOS Previsto para 2027" />
 </p>
@@ -108,11 +108,12 @@ Prints reais capturados diretamente do **CardVault BR** no Android. Quer ver tod
 <a id="videos-de-demonstracao"></a>
 ## Vídeos de Demonstração em Português
 
-Assista aos 6 vídeos curtos e diretos mostrando o **CardVault BR** na prática:
+Assista aos 7 vídeos curtos e diretos mostrando o **CardVault BR** na prática:
 
 | Capa | Vídeo | Duração | Assistir |
 | :---: | :--- | :---: | :---: |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-trailer.jpg" width="130" alt="Capa do Trailer Oficial do CardVault BR" /></a> | **Trailer Oficial do CardVault BR**<br />Conheça em menos de 1 minuto como organizar, valorizar e negociar suas cartas pelo celular. | `51s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-trailer-oficial.mp4) |
+| <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-novidades.jpg" width="130" alt="Capa do vídeo Novos Recursos: 463 Sets, Sets por Artista, Cotação em R$ e Vitrine WhatsApp" /></a> | **Novos Recursos: 463 Sets, Sets por Artista, Cotação em R$ e Vitrine WhatsApp**<br />Catálogo completo na Dex e nos 463 Sets em 9 idiomas (incluindo asiáticas, japonesas vintage e selo 1ª Edição / Unlimited), Sets Personalizados e por Artista com favoritos, cotação nativa em R$ em 1 toque (Mínimo, Médio e Mercado), Vitrine em Grade e Pôster Resumo no WhatsApp com baixa de venda e Câmera HD com recorte inteligente de bordas e zoom por pinça. | `57s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-novidades-catalogo-sets-whatsapp.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-tour.jpg" width="130" alt="Capa do Tour Completo por Todas as Telas" /></a> | **Tour Completo por Todas as Telas**<br />Passeio guiado por cada aba: Início, Acervo, Sets, Câmera, Fotos, Dex, Negociação e Temas. | `1m 39s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-tour-completo.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-dex-temas.jpg" width="130" alt="Capa do vídeo Sets, Dex em Português e Temas de Conquista" /></a> | **Novo Álbum de Sets, Dex em Português e 10 Temas de Conquista**<br />Acompanhe suas coleções, evoluções sem arrastar pro lado e temas destravados por região. | `47s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-sets-dex-temas.mp4) |
 | <a href="https://dasilvarick.github.io/card-vault/#videos"><img src="./videos/poster-negociacao.jpg" width="130" alt="Capa do vídeo Cotações em Reais, Fotos Reais, Estado e WhatsApp" /></a> | **Cotações em Reais, Fotos Reais, Estado (M–D) e WhatsApp**<br />Avalie cartas do estado impecável (M) até danificada (D) e envie propostas prontas no WhatsApp. | `48s` | [Assistir no Site](https://dasilvarick.github.io/card-vault/#videos)<br />[Baixar vídeo](./videos/card-vault-negociacao-precos.mp4) |
