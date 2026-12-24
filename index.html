@@ -52,16 +52,34 @@
           <span>CardVault BR</span>
           <span class="brand-badge">Android</span>
         </a>
-        <nav class="nav-links" aria-label="Navegação principal">
+        <div class="nav-mobile-actions">
+          <a href="#videos" class="nav-cta">Ver Vídeos</a>
+          <button
+            type="button"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+        <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
           <a href="#recursos" class="nav-link">Recursos</a>
           <a href="#telas" class="nav-link">Telas</a>
           <a href="#temas" class="nav-link">Temas</a>
           <a href="#videos" class="nav-link">Vídeos</a>
+          <a href="#gemini" class="nav-link">Chave Gemini</a>
           <a href="#planos" class="nav-link">Grátis vs Pro</a>
           <a href="#perguntas" class="nav-link">Dúvidas</a>
           <a href="./privacy.html" class="nav-link">Privacidade</a>
           <a href="./terms.html" class="nav-link">Termos</a>
-          <a href="#videos" class="nav-cta">Ver Trailer</a>
+          <a href="#videos" class="nav-cta">Ver Vídeos</a>
         </nav>
       </div>
     </header>
@@ -296,16 +314,17 @@
                     <rect x="14" y="15" width="7" height="6" rx="1.5" />
                   </svg>
                 </div>
-                <span class="feature-tag gold">Novo • Grátis e Pro</span>
+                <span class="feature-tag gold">Grátis e Pro</span>
               </div>
-              <h3>Novo Álbum visual de Sets</h3>
+              <h3>Sets Oficiais, Personalizados e Por Artista</h3>
               <p>
-                Disponível no Grátis e no Pro: acompanhe a barra de progresso de cada coleção
-                iniciada e veja no álbum quais cartas você já tem e quais ainda faltam.
+                Explore centenas de Sets oficiais em constante expansão, monte <strong>Sets
+                Personalizados</strong> por tema ou <strong>Por Artista</strong>, filtre pelos
+                idiomas que você coleciona e fixe seus favoritos no topo.
               </p>
             </article>
 
-            <article class="feature-card">
+            <article class="feature-card accent-violet">
               <div class="feature-top">
                 <div class="feature-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -316,13 +335,13 @@
                     <circle cx="12" cy="12" r="3" />
                   </svg>
                 </div>
-                <span class="feature-tag">Câmera &amp; Busca</span>
+                <span class="feature-tag violet">Câmera IA + Lote Pro</span>
               </div>
-              <h3>Câmera Inteligente, Busca Rápida e Buscar Imagem</h3>
+              <h3>Câmera Inteligente, Busca Rápida e Lote (Pro)</h3>
               <p>
-                3 modos na câmera (Coleção, Consultar se já tem e Negociação) em 9 idiomas e cartas
-                japonesas antigas, além da <strong>Busca Rápida</strong> por nome ou número e do
-                botão <strong>Buscar imagem</strong> (catálogo, foto real/galeria ou Google Imagens).
+                Identifique cartas em 9 idiomas (incluindo asiáticas e japonesas vintage) nos modos
+                Coleção, Consultar, Negociação e no novo <strong>Escaneamento em Lote Contínuo
+                (exclusivo Pro)</strong>, além da <strong>Busca Rápida</strong> sem chave de IA.
               </p>
             </article>
 
@@ -335,12 +354,13 @@
                     <path d="M20 15l-5-5-7 7" />
                   </svg>
                 </div>
-                <span class="feature-tag">Fotos Reais</span>
+                <span class="feature-tag">Fotos HD &amp; Zoom</span>
               </div>
-              <h3>Fotos frente e verso na moldura exata</h3>
+              <h3>Câmera HD, Recorte Inteligente e Zoom por Pinça</h3>
               <p>
-                Fotografe a frente e o verso da sua carta física dentro da moldura no formato exato
-                da carta e escolha usar sua foto real como capa no acervo.
+                Fotografe frente e verso em alta definição com <strong>recorte inteligente de
+                bordas</strong> (imune a mesas de madeira), use sua foto real como capa e inspecione
+                cada detalhe com <strong>zoom por pinça</strong> em todo o app.
               </p>
             </article>
 
@@ -353,13 +373,13 @@
                     <line x1="12" y1="6" x2="12" y2="18" />
                   </svg>
                 </div>
-                <span class="feature-tag gold">Preços</span>
+                <span class="feature-tag gold">Preços em R$</span>
               </div>
-              <h3>Cotações em Reais, graduadas e 6 sites</h3>
+              <h3>Cotações Nativas em Reais em 1 Toque</h3>
               <p>
-                Acompanhe cotações automáticas em Reais, registre cartas graduadas (<strong>PSA,
-                BGS, CGC, MGS (Manafix)</strong> e certificadoras brasileiras) e abra 6 sites de
-                pesquisa de preço em 1 toque.
+                Atualize cotações em Reais em 1 toque comparando as faixas <strong>Mínimo, Médio e
+                Mercado</strong>, cadastre graduadas (<strong>PSA, BGS, CGC, MGS</strong>) e abra 6
+                sites de pesquisa na hora.
               </p>
             </article>
 
@@ -374,9 +394,9 @@
               </div>
               <h3>Dex 100% em Português e 10 temas de conquista</h3>
               <p>
-                Acompanhe <span class="mono">1.025</span> espécies com fichas completas e evoluções
-                visíveis sem arrastar pro lado. Complete <span class="mono">100%</span> de cada
-                região para destravar para sempre 10 temas exclusivos de conquista.
+                Acompanhe <span class="mono">1.025</span> espécies com catálogo completo por espécie,
+                evoluções visíveis sem arrastar pro lado e 10 temas exclusivos de conquista
+                destravados ao fechar cada região.
               </p>
             </article>
 
@@ -390,13 +410,13 @@
                     <circle cx="18" cy="20" r="1.5" />
                   </svg>
                 </div>
-                <span class="feature-tag">Negociação</span>
+                <span class="feature-tag">WhatsApp Visual</span>
               </div>
-              <h3>Calculadora de estado (M até D) e WhatsApp</h3>
+              <h3>Vitrine HD no WhatsApp, Baixa de Venda e Estado</h3>
               <p>
-                Calcule o preço justo do estado impecável (M) até danificada (D), monte o
-                <strong>Carrinho de Negociação</strong> com desconto e envie a proposta pronta no
-                WhatsApp.
+                Gere <strong>Vitrine em Grade</strong> ou <strong>Pôster Resumo</strong> em HD para
+                enviar no WhatsApp, dê <strong>baixa rápida de venda</strong> no estoque e calcule
+                o valor justo do estado impecável (M) até danificada (D).
               </p>
             </article>
 
@@ -873,7 +893,7 @@
       </section>
 
       <!-- ================================================================
-           VIDEO SHOWCASE — Main 9:16 Player + 7 Francisca Playlist Cards
+           VIDEO SHOWCASE — Main 9:16 Player + 8 Francisca Playlist Cards
            ================================================================ -->
       <section class="section" id="videos">
         <div class="container">
@@ -881,8 +901,8 @@
             <span class="eyebrow eyebrow-gold">VÍDEOS EM PORTUGUÊS</span>
             <h2>Assista ao CardVault BR funcionando na prática</h2>
             <p class="section-lead">
-              7 vídeos curtos e diretos em Português mostrando cada tela real do aplicativo — do
-              trailer rápido às novidades de catálogo e ao passo a passo do Teste Fechado.
+              8 vídeos curtos e diretos em Português mostrando cada tela real do aplicativo — do
+              trailer oficial ao Escaneamento em Lote Pro, tutorial da chave Gemini e Teste Fechado.
             </p>
           </div>
 
@@ -927,6 +947,7 @@
                 type="button"
                 class="video-item"
                 aria-pressed="true"
+                data-video-id="trailer"
                 data-video="./videos/card-vault-trailer-oficial.mp4"
                 data-src="./videos/card-vault-trailer-oficial.mp4"
                 data-poster="./videos/poster-trailer.jpg"
@@ -949,20 +970,21 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="novidades"
                 data-video="./videos/card-vault-novidades-catalogo-sets-whatsapp.mp4"
                 data-src="./videos/card-vault-novidades-catalogo-sets-whatsapp.mp4"
                 data-poster="./videos/poster-novidades.jpg"
-                data-title="Novos Recursos: 463 Sets, Sets por Artista, Cotação em R$ e Vitrine WhatsApp"
-                data-desc="Catálogo completo na Dex e nos 463 Sets em 9 idiomas, Sets Personalizados e por Artista, cotações nativas em R$ em 1 toque, Vitrine em Grade no WhatsApp e Câmera HD com zoom por pinça."
+                data-title="Novos Recursos: Catálogo, Lote Pro, Cotação em R$ e Vitrine WhatsApp"
+                data-desc="Catálogo completo na Dex e em centenas de Sets oficiais em 9 idiomas, Sets Personalizados e por Artista, cotações nativas em R$ em 1 toque, Escaneamento em Lote (Pro), Vitrine HD no WhatsApp e Câmera HD com zoom por pinça."
               >
                 <span class="video-index" aria-hidden="true">02</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
-                    <span class="video-item-title">Novidades: 463 Sets, Por Artista, Cotação R$ e Vitrine</span>
-                    <span class="video-duration" id="dur-novidades">57s</span>
+                    <span class="video-item-title">Novidades: Catálogo, Lote Pro, Cotação R$ e Vitrine</span>
+                    <span class="video-duration" id="dur-novidades">1m 00s</span>
                   </div>
                   <p class="video-item-desc">
-                    9 idiomas na Dex, Sets por Artista, cotação em 1 toque, Vitrine no WhatsApp e Câmera HD.
+                    Sets oficiais e por Artista em 9 idiomas, Escaneamento em Lote (Pro), cotação em 1 toque e Vitrine HD.
                   </p>
                 </div>
               </button>
@@ -971,13 +993,37 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="gemini"
+                data-video="./videos/card-vault-tutorial-chave-gemini.mp4"
+                data-src="./videos/card-vault-tutorial-chave-gemini.mp4"
+                data-poster="./videos/poster-gemini-tutorial.jpg"
+                data-title="Tutorial: Como Colocar sua Chave Gratuita do Google Gemini"
+                data-desc="Passo a passo em 1 minuto para criar sua chave gratuita no Google AI Studio (sem cartão), colar em Ajustes no CardVault BR e liberar a Câmera IA e o Escaneamento em Lote (Pro)."
+              >
+                <span class="video-index" aria-hidden="true">03</span>
+                <div class="video-item-body">
+                  <div class="video-item-head">
+                    <span class="video-item-title">Tutorial: Como Colocar sua Chave do Google Gemini</span>
+                    <span class="video-duration" id="dur-gemini">54s</span>
+                  </div>
+                  <p class="video-item-desc">
+                    100% gratuito, sem cartão e salvo só no seu celular para usar a Câmera IA e o Lote Pro.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="video-item"
+                aria-pressed="false"
+                data-video-id="tour"
                 data-video="./videos/card-vault-tour-completo.mp4"
                 data-src="./videos/card-vault-tour-completo.mp4"
                 data-poster="./videos/poster-tour.jpg"
                 data-title="Tour Completo por Todas as Telas"
                 data-desc="Passeio guiado por cada aba: Início, Acervo, Sets, Câmera, Fotos Reais, Dex em Português, Carrinho e Temas."
               >
-                <span class="video-index" aria-hidden="true">03</span>
+                <span class="video-index" aria-hidden="true">04</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
                     <span class="video-item-title">Tour Completo por Todas as Telas</span>
@@ -993,16 +1039,17 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="dex-temas"
                 data-video="./videos/card-vault-sets-dex-temas.mp4"
                 data-src="./videos/card-vault-sets-dex-temas.mp4"
                 data-poster="./videos/poster-dex-temas.jpg"
-                data-title="Novo Álbum de Sets, Dex em Português e 10 Temas de Conquista"
-                data-desc="Veja o novo álbum de Sets para Grátis e Pro, a Dex com 1.025 espécies e os temas destravados ao completar cada região."
+                data-title="Álbum de Sets, Dex em Português e 10 Temas de Conquista"
+                data-desc="Veja o álbum de Sets para Grátis e Pro, a Dex com 1.025 espécies e os temas destravados ao completar cada região."
               >
-                <span class="video-index" aria-hidden="true">04</span>
+                <span class="video-index" aria-hidden="true">05</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
-                    <span class="video-item-title">Novo Álbum de Sets, Dex em Português e 10 Temas</span>
+                    <span class="video-item-title">Álbum de Sets, Dex em Português e 10 Temas</span>
                     <span class="video-duration" id="dur-dex-temas">47s</span>
                   </div>
                   <p class="video-item-desc">
@@ -1015,13 +1062,14 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="negociacao"
                 data-video="./videos/card-vault-negociacao-precos.mp4"
                 data-src="./videos/card-vault-negociacao-precos.mp4"
                 data-poster="./videos/poster-negociacao.jpg"
                 data-title="Cotações em Reais, Fotos Reais, Estado (M–D) e WhatsApp"
                 data-desc="Veja cotações em Reais, cartas graduadas, fotos frente e verso, calculadora de estado e envio da proposta pronta no WhatsApp."
               >
-                <span class="video-index" aria-hidden="true">05</span>
+                <span class="video-index" aria-hidden="true">06</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
                     <span class="video-item-title">Cotações em Reais, Fotos Reais, Estado e WhatsApp</span>
@@ -1037,16 +1085,17 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="scanner"
                 data-video="./videos/card-vault-scanner-busca-rapida.mp4"
                 data-src="./videos/card-vault-scanner-busca-rapida.mp4"
                 data-poster="./videos/poster-scanner.jpg"
-                data-title="Câmera Inteligente (3 Modos), Busca Rápida e Buscar Imagem"
-                data-desc="Aprenda a cadastrar cartas em segundos usando os 3 modos da câmera, a Busca Rápida por nome ou número e o botão Buscar imagem."
+                data-title="Câmera Inteligente, Busca Rápida e Buscar Imagem"
+                data-desc="Aprenda a cadastrar cartas em segundos usando a câmera, a Busca Rápida por nome ou número e o botão Buscar imagem."
               >
-                <span class="video-index" aria-hidden="true">06</span>
+                <span class="video-index" aria-hidden="true">07</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
-                    <span class="video-item-title">Câmera Inteligente (3 Modos), Busca Rápida e Imagem</span>
+                    <span class="video-item-title">Câmera Inteligente, Busca Rápida e Buscar Imagem</span>
                     <span class="video-duration" id="dur-scanner">49s</span>
                   </div>
                   <p class="video-item-desc">
@@ -1059,13 +1108,14 @@
                 type="button"
                 class="video-item"
                 aria-pressed="false"
+                data-video-id="pro-teste"
                 data-video="./videos/card-vault-ativar-pro-teste-fechado.mp4"
                 data-src="./videos/card-vault-ativar-pro-teste-fechado.mp4"
                 data-poster="./videos/poster-pro-teste.jpg"
                 data-title="Como Ativar o Pro no Teste Fechado (Oportunidade Única)"
                 data-desc="Passo a passo rápido para participantes do Teste Fechado ativarem a licença Pro Vitalícia gratuitamente durante este período temporário."
               >
-                <span class="video-index" aria-hidden="true">07</span>
+                <span class="video-index" aria-hidden="true">08</span>
                 <div class="video-item-body">
                   <div class="video-item-head">
                     <span class="video-item-title">Ativar o Pro no Teste Fechado • Período Temporário</span>
@@ -1076,6 +1126,115 @@
                   </p>
                 </div>
               </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TUTORIAL: COMO COLOCAR SUA CHAVE GRATUITA DO GOOGLE GEMINI
+           ================================================================ -->
+      <section class="section section-alt" id="gemini">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-violet">GUIA RÁPIDO • 1 MINUTO</span>
+            <h2>Como colocar sua chave gratuita do Google Gemini</h2>
+            <p class="section-lead">
+              A chave pessoal do Google Gemini libera o reconhecimento automático pela
+              <strong>Câmera IA</strong> e o <strong>Escaneamento em Lote (Pro)</strong>. É gratuita,
+              não exige cartão de crédito e fica salva somente no seu celular.
+            </p>
+          </div>
+
+          <div class="gemini-trust-strip">
+            <span class="gemini-trust-badge">✓ 100% Gratuito no Google AI Studio</span>
+            <span class="gemini-trust-badge gold">💳 Não exige cartão de crédito</span>
+            <span class="gemini-trust-badge violet">🔒 Salva exclusivamente no seu aparelho</span>
+            <span class="gemini-trust-badge">🔍 Opcional — Busca Rápida funciona sem chave</span>
+          </div>
+
+          <div class="gemini-steps-grid">
+            <article class="gemini-step-card">
+              <div class="gemini-step-top">
+                <span class="gemini-step-num">01</span>
+                <span class="gemini-step-tag">Google AI Studio</span>
+              </div>
+              <h3>Acesse com seu Gmail</h3>
+              <p>
+                No CardVault BR, abra <strong>Ajustes → Chave de IA (Google Gemini)</strong> e toque
+                em <strong>Criar chave</strong>, ou acesse diretamente pelo navegador do celular e
+                faça login com sua conta Google.
+              </p>
+              <span class="gemini-code-chip">aistudio.google.com/apikey</span>
+            </article>
+
+            <article class="gemini-step-card">
+              <div class="gemini-step-top">
+                <span class="gemini-step-num">02</span>
+                <span class="gemini-step-tag">Gerar código</span>
+              </div>
+              <h3>Crie e copie a chave API</h3>
+              <p>
+                Toque em <strong>Criar chave de API</strong> (<em>Create API key</em>), escolha um
+                projeto gratuito e toque em <strong>Copiar</strong>. A chave é um código único que
+                começa com <span class="mono">AIza...</span>.
+              </p>
+              <span class="gemini-code-chip">AIzaSy... (sem espaços extras)</span>
+            </article>
+
+            <article class="gemini-step-card">
+              <div class="gemini-step-top">
+                <span class="gemini-step-num">03</span>
+                <span class="gemini-step-tag">Ajustes do app</span>
+              </div>
+              <h3>Cole no app e toque em Salvar</h3>
+              <p>
+                Volte na aba <strong>Ajustes</strong> do CardVault BR, cole o código no campo
+                <strong>Chave de IA (Google Gemini)</strong> e toque em <strong>Salvar</strong> até
+                aparecer o selo verde <strong>Salva no aparelho</strong>.
+              </p>
+              <span class="gemini-code-chip">Status: ✓ Salva no aparelho</span>
+            </article>
+
+            <article class="gemini-step-card is-highlight">
+              <div class="gemini-step-top">
+                <span class="gemini-step-num">04</span>
+                <span class="gemini-step-tag">Pronto!</span>
+              </div>
+              <h3>Escaneie 1 carta ou em Lote (Pro)</h3>
+              <p>
+                Abra a aba <strong>Escanear → Câmera IA</strong> para identificar cartas em 9
+                idiomas na hora — ou ative o <strong>Modo Lote Contínuo (Pro)</strong> para passar
+                várias cartas seguidas com soma ao vivo!
+              </p>
+              <span class="gemini-code-chip">Coleção • Consultar • Negociação • Lote Pro</span>
+            </article>
+          </div>
+
+          <div class="gemini-cta-bar">
+            <div class="gemini-cta-copy">
+              <h3>Quer criar sua chave agora ou ver o passo a passo em vídeo?</h3>
+              <p>
+                Sua chave nunca sai do seu Android e nem entra nos arquivos de backup. Se preferir
+                não configurar agora, a <strong>Busca Rápida</strong> por nome ou número já funciona
+                na hora!
+              </p>
+            </div>
+            <div class="gemini-cta-actions">
+              <a
+                href="https://aistudio.google.com/apikey"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Abrir Google AI Studio ↗
+              </a>
+              <a href="#videos" class="btn btn-gold" data-jump-video="gemini">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+                Assistir Tutorial em Vídeo
+              </a>
             </div>
           </div>
         </div>
@@ -1139,9 +1298,10 @@
               </div>
 
               <ul class="plan-list">
-                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Tudo do Plano Grátis</strong> (incluindo o Novo Álbum de Sets)</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Tudo do Plano Grátis</strong> (Sets Oficiais, Personalizados, Por Artista e Vitrine WhatsApp)</span></li>
                 <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Cartas ilimitadas</strong> e <strong>perfis separados ilimitados</strong></span></li>
-                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Dex de Colecionador 100% em Português</strong> com <span class="mono">1.025</span> espécies e evoluções completas sem arrastar pro lado</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Escaneamento em Lote (Scan Contínuo) exclusivo</strong> para avaliar, somar e catalogar várias cartas em sequência com revisão rápida</span></li>
+                <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Dex de Colecionador 100% em Português</strong> com <span class="mono">1.025</span> espécies, catálogo completo por espécie e evoluções sem arrastar pro lado</span></li>
                 <li><span class="plan-check" aria-hidden="true">✓</span><span><strong><span class="mono">10</span> temas exclusivos de conquista</strong> desbloqueados para sempre ao fechar <span class="mono">100%</span> de cada região</span></li>
                 <li><span class="plan-check" aria-hidden="true">✓</span><span><strong>Ícone Dourado Pro</strong> exclusivo na tela inicial do Android</span></li>
                 <li><span class="plan-check" aria-hidden="true">✓</span><span>Exportar e restaurar cópia de segurança e planilha <strong>sem limite de cartas</strong></span></li>
@@ -1200,12 +1360,25 @@
             </details>
 
             <details class="faq-item">
-              <summary class="faq-question">Como funciona a Câmera Inteligente e a Busca Rápida?</summary>
+              <summary class="faq-question">Como funciona a Câmera Inteligente e a chave do Google Gemini?</summary>
               <div class="faq-answer">
                 Você pode usar a <strong>Busca Rápida</strong> por nome ou número da carta na hora,
-                sem configurar nada. Se quiser identificar cartas apontando a câmera em 3 modos
-                (Coleção, Consultar se já tem ou Negociação), basta cadastrar sua chave pessoal
-                gratuita do Google Gemini em <em>Ajustes</em> — ela fica salva só no seu celular.
+                sem configurar nada. Se quiser identificar cartas apontando a câmera nos modos
+                <em>Coleção</em>, <em>Consultar</em>, <em>Negociação</em> ou <em>Lote (Pro)</em>,
+                basta cadastrar sua chave pessoal gratuita do Google Gemini em <em>Ajustes</em> —
+                ela fica salva só no seu celular. Veja o passo a passo completo na seção
+                <a href="#gemini" style="color: var(--emerald-bright); text-decoration: underline;">Como colocar sua chave do Google Gemini</a>.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Como funciona o Escaneamento em Lote (exclusivo Pro)?</summary>
+              <div class="faq-answer">
+                No plano <strong>Pro Vitalício</strong>, você desbloqueia o modo <strong>Lote
+                (Scan Contínuo)</strong> na aba Escanear: basta passar várias cartas em sequência
+                pela câmera para somar o valor total em Reais em tempo real, detectar duplicadas e
+                revisar o lote inteiro antes de salvar no Acervo ou enviar para o Carrinho de
+                Negociação.
               </div>
             </details>
 

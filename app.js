@@ -2,7 +2,39 @@
   'use strict';
 
   /* ========================================================================
-     1. Hero Screen Switcher (7 Real v1.15.0 Screens)
+     0. Responsive Mobile Navigation Drawer + Quick Video Jump Triggers
+     ======================================================================== */
+  var navToggle = document.getElementById('nav-toggle');
+  var navLinks = document.getElementById('nav-links');
+
+  function setNavOpen(open) {
+    if (!navToggle || !navLinks) return;
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navLinks.classList.toggle('is-open', open);
+  }
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', function () {
+      var isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+      setNavOpen(!isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        setNavOpen(false);
+      });
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        setNavOpen(false);
+        navToggle.focus();
+      }
+    });
+  }
+
+  /* ========================================================================
+     1. Hero Screen Switcher (7 Real App Screens)
      ======================================================================== */
   var heroImg = document.getElementById('hero-phone-img');
   var heroCaption = document.getElementById('hero-phone-caption');
@@ -255,6 +287,18 @@
   playlistItems.forEach(function (item) {
     item.addEventListener('click', function () {
       selectVideo(item, true);
+    });
+  });
+
+  var videoJumpButtons = Array.prototype.slice.call(document.querySelectorAll('[data-jump-video]'));
+  videoJumpButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var targetId = btn.getAttribute('data-jump-video');
+      if (!targetId) return;
+      var targetItem = document.querySelector('.video-item[data-video-id="' + targetId + '"]');
+      if (targetItem) {
+        selectVideo(targetItem, true);
+      }
     });
   });
 })();

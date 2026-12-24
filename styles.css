@@ -1,14 +1,14 @@
 /* ==========================================================================
-   CardVault BR v1.15.0 — Obsidian Emerald & Collector Gold Design System
+   CardVault BR — Obsidian Emerald & Collector Gold Design System (Responsive)
    ========================================================================== */
 
 :root {
-  --bg-base: #060e10;
-  --bg-deep: #091518;
-  --surface: #0f2024;
-  --surface-elevated: #13292e;
-  --surface-glass: rgba(15, 32, 36, 0.74);
-  --surface-strong: rgba(12, 26, 30, 0.92);
+  --bg-base: #050c0e;
+  --bg-deep: #081417;
+  --surface: #0e1e23;
+  --surface-elevated: #142b31;
+  --surface-glass: rgba(14, 30, 35, 0.78);
+  --surface-strong: rgba(10, 23, 27, 0.94);
 
   --emerald: #10b981;
   --emerald-glow: #34d399;
@@ -30,22 +30,22 @@
 
   --border: rgba(52, 211, 153, 0.16);
   --border-strong: rgba(52, 211, 153, 0.34);
-  --border-gold: rgba(245, 158, 11, 0.4);
-  --border-violet: rgba(139, 92, 246, 0.34);
+  --border-gold: rgba(245, 158, 11, 0.42);
+  --border-violet: rgba(139, 92, 246, 0.36);
 
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
   --radius-xl: 32px;
 
-  --shadow-card: 0 18px 44px rgba(0, 0, 0, 0.38);
-  --shadow-phone: 0 28px 70px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-phone: 0 32px 76px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.07);
 
   --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  --max-w: 1180px;
+  --max-w: 1260px;
 }
 
 *,
@@ -1778,5 +1778,355 @@ p {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   Modern Aesthetic Enhancements, Gemini Key Tutorial & Full Responsiveness
+   ========================================================================== */
+
+.nav-mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-toggle {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: rgba(19, 41, 46, 0.78);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-toggle:hover,
+.nav-toggle:focus-visible {
+  border-color: var(--emerald-glow);
+  background: rgba(19, 41, 46, 0.98);
+  outline: none;
+}
+
+.nav-toggle svg {
+  width: 20px;
+  height: 20px;
+}
+
+.feature-card,
+.plan-card,
+.video-player-card,
+.gallery-card,
+.theme-highlight-box {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.feature-card {
+  box-shadow: var(--shadow-card);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(52, 211, 153, 0.18);
+}
+
+.feature-card.accent-gold:hover {
+  border-color: rgba(251, 191, 36, 0.62);
+}
+
+.feature-card.accent-violet:hover {
+  border-color: rgba(167, 139, 250, 0.62);
+}
+
+.video-player-card {
+  position: sticky;
+  top: 88px;
+}
+
+/* Dedicated Google Gemini Key Tutorial Section */
+.gemini-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.gemini-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--emerald-bright);
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.gemini-trust-badge.gold {
+  color: var(--gold-bright);
+  background: var(--gold-tint);
+  border-color: rgba(245, 158, 11, 0.34);
+}
+
+.gemini-trust-badge.violet {
+  color: var(--violet-soft);
+  background: var(--violet-tint);
+  border-color: rgba(139, 92, 246, 0.36);
+}
+
+.gemini-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gemini-step-card {
+  background: var(--surface-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.gemini-step-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+}
+
+.gemini-step-card.is-highlight {
+  border-color: var(--border-gold);
+  background: linear-gradient(160deg, rgba(245, 158, 11, 0.12) 0%, rgba(14, 30, 35, 0.86) 65%);
+}
+
+.gemini-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.gemini-step-num {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: #041310;
+  background: linear-gradient(135deg, #5eead4 0%, #10b981 100%);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+}
+
+.gemini-step-card.is-highlight .gemini-step-num {
+  color: #1a1002;
+  background: linear-gradient(135deg, #fef08a 0%, #f59e0b 100%);
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.3);
+}
+
+.gemini-step-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gemini-step-card h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.gemini-step-card p {
+  font-size: 0.91rem;
+  color: var(--text-muted);
+  line-height: 1.58;
+}
+
+.gemini-code-chip {
+  display: inline-block;
+  margin-top: auto;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: rgba(5, 12, 14, 0.85);
+  border: 1px solid rgba(52, 211, 153, 0.26);
+  color: var(--emerald-bright);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.gemini-cta-bar {
+  margin-top: 30px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.13) 0%, rgba(15, 32, 36, 0.88) 55%, rgba(245, 158, 11, 0.12) 100%);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xl);
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-card);
+}
+
+.gemini-cta-copy {
+  max-width: 620px;
+}
+
+.gemini-cta-copy h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.gemini-cta-copy p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.gemini-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Large / Ultrawide Desktop Scaling */
+@media (min-width: 1480px) {
+  :root {
+    --max-w: 1380px;
+  }
+
+  .section {
+    padding-block: 104px;
+  }
+
+  .features-grid {
+    gap: 26px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+/* Tablet & Compact Laptop */
+@media (max-width: 1120px) {
+  .gemini-steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .video-player-card {
+    position: static;
+  }
+}
+
+/* Mobile Navigation Drawer & Small Phone Polish */
+@media (max-width: 960px) {
+  .nav-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+    padding-block: 10px;
+    gap: 12px;
+  }
+
+  .nav-mobile-actions {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px;
+    margin-top: 4px;
+    border-radius: 18px;
+    background: var(--surface-strong);
+    border: 1px solid var(--border-strong);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+  }
+
+  .nav-links .nav-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .gemini-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gemini-cta-bar {
+    padding: 20px 18px;
+  }
+
+  .gemini-cta-actions,
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .gemini-cta-actions .btn,
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-tabs,
+  .filter-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    width: 100%;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .hero-tabs::-webkit-scrollbar,
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero-tab,
+  .filter-btn {
+    flex-shrink: 0;
   }
 }
